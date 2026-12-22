@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Емблема КУ Пісківський терцентр">
+  <circle cx="32" cy="32" r="30" fill="#1E2B36" stroke="#B79951" stroke-width="2.5"/>
+  <path d="M32 10 L48 16 V31 C48 42.2 41 50.4 32 54 C23 50.4 16 42.2 16 31 V16 Z" fill="#2F4659" stroke="#D4B46A" stroke-width="1.5"/>
+  <path d="M32 17 L24 29 H28.5 L22.5 39 H41.5 L35.5 29 H40 Z" fill="#E8F4FF"/>
+  <rect x="30.2" y="39" width="3.6" height="6" rx="1" fill="#D4B46A"/>
+  <path d="M22 46 H42" stroke="#74A4CB" stroke-width="2" stroke-linecap="round"/>
+</svg>
