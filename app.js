@@ -342,4 +342,90 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeLightbox();
   });
+
+  // Dynamic News Loader (news.json)
+  const newsGrid = document.getElementById("news-grid");
+  function isSafeUrl(url) {
+    if (!url || typeof url !== "string") return false;
+    const trimmed = url.trim();
+    return /^https?:\/\//i.test(trimmed) || /^assets\/[a-zA-Z0-9._\-\/]+$/.test(trimmed);
+  }
+  function renderNewsText(item) {
+    const raw = String(item.text || "");
+    const linkText = item.linkText ? String(item.linkText) : "";
+    const linkUrl = item.linkUrl && /^https?:\/\//i.test(String(item.linkUrl).trim()) ? String(item.linkUrl).trim() : "";
+    if (linkText && linkUrl && raw.includes(linkText)) {
+      const idx = raw.indexOf(linkText);
+      return (
+        escapeHtml(raw.slice(0, idx)) +
+        '<a href="' + escapeHtml(linkUrl) + '" target="_blank" rel="noopener noreferrer">' +
+        escapeHtml(linkText) +
+        "</a>" +
+        escapeHtml(raw.slice(idx + linkText.length))
+      );
+    }
+    return escapeHtml(raw);
+  }
+  function buildNewsCard(item) {
+    const featured = Boolean(item.featured);
+    const hasImg = isSafeUrl(item.image);
+    const imgClass = item.imageContain ? ' class="is-contain"' : "";
+    const dims =
+      Number(item.width) > 0 && Number(item.height) > 0
+        ? ' width="' + Number(item.width) + '" height="' + Number(item.height) + '"'
+        : "";
+    const mediaHtml = hasImg
+      ? '<div class="news-media"><img' +
+        imgClass +
+        ' src="' + escapeHtml(item.image.trim()) + '"' +
+        ' alt="' + escapeHtml(String(item.alt || item.title || "")) + '"' +
+        dims +
+        ' loading="lazy" /></div>'
+      : "";
+
+    let tagsHtml = "";
+    const tags = item.tags ? escapeHtml(String(item.tags)) : "";
+    const phone = item.phone ? String(item.phone).trim() : "";
+    const phoneHref = phone ? phone.replace(/[^\d+]/g, "") : "";
+    if (tags || phone) {
+      let inner = tags;
+      if (phone && phoneHref) {
+        const tel = phoneHref.startsWith("+") ? phoneHref : "+38" + phoneHref;
+        inner += (inner ? " · " : "") + '<a href="tel:' + escapeHtml(tel) + '">' + escapeHtml(phone) + "</a>";
+      }
+      tagsHtml = '<div class="news-tags">' + inner + "</div>";
+    }
+
+    const bodyHtml =
+      '<span class="news-date">' + escapeHtml(String(item.date || "")) + "</span>" +
+      "<h3>" + escapeHtml(String(item.title || "")) + "</h3>" +
+      "<p>" + renderNewsText(item) + "</p>" +
+      tagsHtml;
+
+    if (featured) {
+      return (
+        '<article class="news-card news-card--featured">' +
+        mediaHtml +
+        '<div style="display:flex;flex-direction:column;gap:10px;">' +
+        bodyHtml +
+        "</div>" +
+        "</article>"
+      );
+    }
+    return '<article class="news-card">' + mediaHtml + bodyHtml + "</article>";
+  }
+
+  async function loadNews() {
+    if (!newsGrid || !window.fetch) return;
+    try {
+      const res = await fetch("news.json?v=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) return;
+      const items = await res.json();
+      if (!Array.isArray(items) || !items.length) return;
+      newsGrid.innerHTML = items.map(buildNewsCard).join("");
+    } catch (e) {
+      // Keep static HTML fallback (e.g., when opened directly via file://)
+    }
+  }
+  loadNews();
 })();

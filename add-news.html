@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Додати новину — КУ «Пісківський терцентр»</title>
+  <link rel="icon" type="image/jpeg" href="assets/img/emblem.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .editor-wrap {
+      padding: 36px 0 64px;
+    }
+    .editor-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .editor-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .editor-card h2 {
+      margin: 0 0 14px;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--slate-dark);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--sky);
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+    .field input[type="text"],
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+      background: #ffffff;
+    }
+    .field textarea {
+      min-height: 110px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+    .field-hint {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      cursor: pointer;
+    }
+    .check-row input {
+      margin-top: 4px;
+      accent-color: var(--slate);
+    }
+    .dropzone {
+      border: 2px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      text-align: center;
+      background: var(--paper);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .dropzone:hover,
+    .dropzone.is-drag {
+      border-color: var(--sky);
+      background: var(--sky-soft);
+    }
+    .dropzone input[type="file"] {
+      display: none;
+    }
+    .photo-meta {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .steps-mini {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+    .steps-mini li {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .steps-mini strong {
+      color: var(--slate-dark);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .json-preview {
+      width: 100%;
+      min-height: 145px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      padding: 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: #f8fafc;
+      color: var(--ink);
+      resize: vertical;
+    }
+    .status-pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--sky-soft);
+      color: var(--slate-dark);
+      margin-bottom: 12px;
+    }
+    .status-pill.is-warn {
+      background: var(--gold-soft);
+      color: #6b531c;
+    }
+    .preview-box .news-card--featured {
+      grid-template-columns: 1fr;
+    }
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.84rem;
+    }
+    @media (max-width: 900px) {
+      .editor-grid,
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/emblem.jpg" alt="Емблема КУ «Пісківський терцентр»" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-name">КУ «Пісківський терцентр»</span>
+          <span class="brand-sub">Додавання новини (без редагування HTML)</span>
+        </span>
+      </a>
+      <a class="btn btn-outline-light btn-sm" href="index.html#news">← На сайт</a>
+    </div>
+  </header>
+
+  <main class="container editor-wrap">
+    <div class="section-head" style="margin-bottom: 24px;">
+      <div class="section-kicker">Інструмент редактора</div>
+      <h1>Публікація нової новини з фото</h1>
+      <p>Заповніть форму нижче: сторінка автоматично стисне фото до оптимального розміру, покаже вигляд картки й підготує готовий файл <code>news.json</code> для завантаження на GitHub.</p>
+    </div>
+
+    <div class="editor-grid">
+      <!-- Form -->
+      <section class="editor-card">
+        <h2>1. Дані новини</h2>
+
+        <div id="json-status" class="status-pill">Завантаження поточного news.json…</div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-date">Дата або мітка</label>
+            <input type="text" id="f-date" placeholder="22 грудня 2026" />
+          </div>
+          <div class="field">
+            <label for="f-phone">Телефон (необов’язково)</label>
+            <input type="text" id="f-phone" placeholder="(096) 123-04-26" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-title">Заголовок новини</label>
+          <input type="text" id="f-title" placeholder="Наприклад: Видача зимових наборів родинам громади" />
+        </div>
+
+        <div class="field">
+          <label for="f-text">Текст новини</label>
+          <textarea id="f-text" placeholder="Коротко опишіть подію: що відбулося, для кого допомога, хто партнери…"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="f-tags">Підпис / хештеги внизу (необов’язково)</label>
+          <input type="text" id="f-tags" value="#Пісківський_Терцентр" />
+        </div>
+
+        <div class="field">
+          <label>Фото до новини</label>
+          <label class="dropzone" id="dropzone" for="f-photo">
+            <input type="file" id="f-photo" accept="image/*" />
+            <strong>Натисніть, щоб обрати фото</strong><br />
+            <span class="field-hint">або перетягніть файл сюди — автоматично стиснеться до 1200 px (JPEG)</span>
+          </label>
+          <div class="photo-meta" id="photo-meta" hidden>
+            <span id="photo-info"></span>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-dl-photo">Завантажити фото</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-filename">Назва файлу фото (латиницею, без пробілів)</label>
+          <input type="text" id="f-filename" placeholder="news-2026-12-22.jpg" />
+          <div class="field-hint">Шлях у репозиторії: <code id="path-hint">assets/img/news/news-2026-12-22.jpg</code></div>
+        </div>
+
+        <div class="field">
+          <label for="f-alt">Опис фото для доступності (alt)</label>
+          <input type="text" id="f-alt" placeholder="Коротко: що зображено на фото" />
+        </div>
+
+        <label class="check-row">
+          <input type="checkbox" id="f-featured" />
+          <span><strong>Зробити великою головною новиною</strong> (попередня головна автоматично стане звичайною карткою)</span>
+        </label>
+        <label class="check-row">
+          <input type="checkbox" id="f-contain" />
+          <span>Це логотип на білому фоні (не обрізати краї)</span>
+        </label>
+      </section>
+
+      <!-- Preview & Publish -->
+      <section class="editor-card preview-box" style="display:flex;flex-direction:column;gap:18px;">
+        <div>
+          <h2>2. Попередній перегляд</h2>
+          <div id="live-preview"></div>
+        </div>
+
+        <div>
+          <h2>3. Опублікувати на GitHub</h2>
+          <ol class="steps-mini">
+            <li>
+              <strong>Крок 1 — Завантажте оптимізоване фото</strong>
+              Натисніть «Завантажити фото» зліва, потім перетягніть його в папку <code>assets/img/news/</code> на GitHub та натисніть <em>Commit changes</em>.
+              <div class="action-row">
+                <a class="btn btn-outline btn-sm" href="https://github.com/piskivkacentr/piskivka-tercentr/upload/main/assets/img/news" target="_blank" rel="noopener noreferrer">Відкрити assets/img/news/ на GitHub →</a>
+              </div>
+            </li>
+            <li>
+              <strong>Крок 2 — Оновіть <code>news.json</code></strong>
+              Завантажте готовий файл <code>news.json</code> і перетягніть його в корінь репозиторію (або скопіюйте запис і вставте у <code>news.json</code>).
+              <div class="action-row">
+                <button type="button" class="btn btn-slate btn-sm" id="btn-dl-json">Завантажити оновлений news.json</button>
+                <a class="btn btn-outline btn-sm" href="https://github.com/piskivkacentr/piskivka-tercentr/upload/main" target="_blank" rel="noopener noreferrer">Завантажити в корінь GitHub →</a>
+                <a class="btn btn-outline btn-sm" href="https://github.com/piskivkacentr/piskivka-tercentr/edit/main/news.json" target="_blank" rel="noopener noreferrer">Редагувати news.json →</a>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <label for="json-output" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-weight:600;font-size:0.86rem;">
+            <span>JSON-запис нової новини</span>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-copy-json">Копіювати запис</button>
+          </label>
+          <textarea id="json-output" class="json-preview" readonly></textarea>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const MONTHS_UK = [
+        "січня", "лютого", "березня", "квітня", "травня", "червня",
+        "липня", "серпня", "вересня", "жовтня", "листопада", "грудня"
+      ];
+      const now = new Date();
+      const pad = (n) => String(n).padStart(2, "0");
+      const todayIso = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
+      const todayUk = now.getDate() + " " + MONTHS_UK[now.getMonth()] + " " + now.getFullYear();
+
+      const el = (id) => document.getElementById(id);
+      const fDate = el("f-date");
+      const fPhone = el("f-phone");
+      const fTitle = el("f-title");
+      const fText = el("f-text");
+      const fTags = el("f-tags");
+      const fPhoto = el("f-photo");
+      const fFilename = el("f-filename");
+      const fAlt = el("f-alt");
+      const fFeatured = el("f-featured");
+      const fContain = el("f-contain");
+      const dropzone = el("dropzone");
+      const photoMeta = el("photo-meta");
+      const photoInfo = el("photo-info");
+      const btnDlPhoto = el("btn-dl-photo");
+      const btnDlJson = el("btn-dl-json");
+      const btnCopyJson = el("btn-copy-json");
+      const pathHint = el("path-hint");
+      const livePreview = el("live-preview");
+      const jsonOutput = el("json-output");
+      const jsonStatus = el("json-status");
+      const toastEl = el("toast");
+
+      let existingNews = [];
+      let photoBlob = null;
+      let photoPreviewUrl = "";
+      let photoW = 0;
+      let photoH = 0;
+      let toastTimer = null;
+
+      fDate.value = todayUk;
+      fFilename.value = "news-" + todayIso + ".jpg";
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("is-visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2400);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function cleanFilename(name) {
+        let s = (name || ("news-" + todayIso + ".jpg")).trim().toLowerCase();
+        s = s.replace(/\s+/g, "-").replace(/[^a-z0-9._-]/g, "");
+        if (!s || s === ".jpg") s = "news-" + todayIso + ".jpg";
+        if (!/\.(jpg|jpeg)$/i.test(s)) s = s.replace(/\.[^.]+$/, "") + ".jpg";
+        return s;
+      }
+
+      const TRANSLIT = {
+        а:"a",б:"b",в:"v",г:"h",ґ:"g",д:"d",е:"e",є:"ie",ж:"zh",з:"z",и:"y",і:"i",ї:"i",й:"i",
+        к:"k",л:"l",м:"m",н:"n",о:"o",п:"p",р:"r",с:"s",т:"t",у:"u",ф:"f",х:"kh",ц:"ts",ч:"ch",
+        ш:"sh",щ:"shch",ь:"",ю:"iu",я:"ia"
+      };
+      function slugFromTitle(title) {
+        let out = "";
+        for (const ch of (title || "").toLowerCase()) {
+          if (TRANSLIT[ch] !== undefined) out += TRANSLIT[ch];
+          else if (/[a-z0-9]/.test(ch)) out += ch;
+          else if (/\s|-/.test(ch)) out += "-";
+        }
+        out = out.replace(/-+/g, "-").replace(/^-|-$/g, "").slice(0, 32).replace(/-$/, "");
+        return out ? "news-" + todayIso + "-" + out + ".jpg" : "news-" + todayIso + ".jpg";
+      }
+
+      let filenameEdited = false;
+      fFilename.addEventListener("input", () => {
+        filenameEdited = true;
+        update();
+      });
+
+      function buildItem(includePreview) {
+        const fname = cleanFilename(fFilename.value);
+        const item = {
+          date: fDate.value.trim() || todayUk,
+          title: fTitle.value.trim() || "Заголовок новини",
+          text: fText.value.trim() || "Текст новини з’явиться тут.",
+          image: includePreview && photoPreviewUrl ? photoPreviewUrl : ("assets/img/news/" + fname),
+          alt: fAlt.value.trim() || fTitle.value.trim() || "Фото до новини"
+        };
+        if (photoW > 0 && photoH > 0) {
+          item.width = photoW;
+          item.height = photoH;
+        }
+        if (fContain.checked) item.imageContain = true;
+        item.tags = fTags.value.trim();
+        if (fPhone.value.trim()) item.phone = fPhone.value.trim();
+        item.featured = fFeatured.checked;
+        return item;
+      }
+
+      function update() {
+        if (!filenameEdited && fTitle.value.trim()) {
+          fFilename.value = slugFromTitle(fTitle.value);
+        }
+        const fname = cleanFilename(fFilename.value);
+        pathHint.textContent = "assets/img/news/" + fname;
+
+        const dataItem = buildItem(false);
+        jsonOutput.value = JSON.stringify(dataItem, null, 2);
+
+        const pItem = buildItem(true);
+        const mediaSrc = photoPreviewUrl ? photoPreviewUrl : "assets/img/community.jpg";
+        const imgClass = pItem.imageContain ? ' class="is-contain"' : "";
+        let tagsHtml = "";
+        if (pItem.tags || pItem.phone) {
+          let inner = escapeHtml(pItem.tags || "");
+          if (pItem.phone) {
+            inner += (inner ? " · " : "") + '<a href="#">' + escapeHtml(pItem.phone) + "</a>";
+          }
+          tagsHtml = '<div class="news-tags">' + inner + "</div>";
+        }
+        const cls = pItem.featured ? "news-card news-card--featured" : "news-card";
+        livePreview.innerHTML =
+          '<article class="' + cls + '">' +
+            '<div class="news-media"><img' + imgClass + ' src="' + escapeHtml(mediaSrc) + '" alt="' + escapeHtml(pItem.alt) + '" /></div>' +
+            '<div style="display:flex;flex-direction:column;gap:10px;">' +
+              '<span class="news-date">' + escapeHtml(pItem.date) + "</span>" +
+              "<h3>" + escapeHtml(pItem.title) + "</h3>" +
+              "<p>" + escapeHtml(pItem.text) + "</p>" +
+              tagsHtml +
+            "</div>" +
+          "</article>";
+      }
+
+      function processImage(file) {
+        if (!file || !file.type.startsWith("image/")) {
+          showToast("Оберіть файл зображення (JPG, PNG, WebP).");
+          return;
+        }
+        const origKB = Math.round(file.size / 1024);
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1200;
+            let w = img.naturalWidth;
+            let h = img.naturalHeight;
+            if (Math.max(w, h) > maxDim) {
+              const scale = maxDim / Math.max(w, h);
+              w = Math.round(w * scale);
+              h = Math.round(h * scale);
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.fillStyle = "#ffffff";
+            ctx.fillRect(0, 0, w, h);
+            ctx.drawImage(img, 0, 0, w, h);
+            canvas.toBlob((blob) => {
+              if (!blob) return;
+              if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+              photoBlob = blob;
+              photoW = w;
+              photoH = h;
+              photoPreviewUrl = URL.createObjectURL(blob);
+              const newKB = Math.round(blob.size / 1024);
+              photoMeta.hidden = false;
+              photoInfo.textContent = "Готово: " + w + "×" + h + " px · " + origKB + " КБ → " + newKB + " КБ";
+              update();
+              showToast("Фото оптимізовано!");
+            }, "image/jpeg", 0.84);
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      fPhoto.addEventListener("change", () => {
+        if (fPhoto.files && fPhoto.files[0]) processImage(fPhoto.files[0]);
+      });
+      ["dragenter", "dragover"].forEach((ev) => {
+        dropzone.addEventListener(ev, (e) => {
+          e.preventDefault();
+          dropzone.classList.add("is-drag");
+        });
+      });
+      ["dragleave", "drop"].forEach((ev) => {
+        dropzone.addEventListener(ev, (e) => {
+          e.preventDefault();
+          dropzone.classList.remove("is-drag");
+        });
+      });
+      dropzone.addEventListener("drop", (e) => {
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) processImage(e.dataTransfer.files[0]);
+      });
+
+      function triggerDownload(blob, filename) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      btnDlPhoto.addEventListener("click", () => {
+        if (!photoBlob) {
+          showToast("Спочатку оберіть фото.");
+          return;
+        }
+        triggerDownload(photoBlob, cleanFilename(fFilename.value));
+      });
+
+      btnCopyJson.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(jsonOutput.value);
+        } catch (e) {
+          jsonOutput.select();
+          document.execCommand("copy");
+        }
+        showToast("JSON-запис скопійовано!");
+      });
+
+      btnDlJson.addEventListener("click", () => {
+        if (!existingNews.length) {
+          showToast("Відкрийте цю сторінку онлайн (через GitHub Pages), щоб завантажити повний news.json.");
+          return;
+        }
+        const newItem = buildItem(false);
+        let list = existingNews.map((it) => Object.assign({}, it));
+        if (newItem.featured) {
+          list.forEach((it) => { it.featured = false; });
+          list.unshift(newItem);
+        } else {
+          const featIdx = list.findIndex((it) => it.featured);
+          if (featIdx === 0) {
+            list.splice(1, 0, newItem);
+          } else {
+            list.unshift(newItem);
+          }
+        }
+        const blob = new Blob([JSON.stringify(list, null, 2) + "\n"], { type: "application/json;charset=utf-8" });
+        triggerDownload(blob, "news.json");
+        showToast("Завантажено оновлений news.json (" + list.length + " новин)");
+      });
+
+      [fDate, fPhone, fTitle, fText, fTags, fAlt, fFeatured, fContain].forEach((input) => {
+        input.addEventListener("input", update);
+        input.addEventListener("change", update);
+      });
+
+      async function loadCurrentNews() {
+        try {
+          const res = await fetch("news.json?v=" + Date.now(), { cache: "no-store" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const data = await res.json();
+          if (Array.isArray(data)) {
+            existingNews = data;
+            jsonStatus.textContent = "Підключено news.json (" + data.length + " новин на сайті)";
+            jsonStatus.classList.remove("is-warn");
+            return;
+          }
+        } catch (e) {
+          jsonStatus.textContent = "Не вдалося прочитати news.json автоматично — скопіюйте лише JSON-запис справа";
+          jsonStatus.classList.add("is-warn");
+        }
+      }
+
+      loadCurrentNews();
+      update();
+    })();
+  </script>
+</body>
+</html>
