@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КУ «Пісківський терцентр» — Центр надання соціальних послуг</title>
+  <meta name="description" content="Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради»: соціальні послуги, підтримка ветеранів, психолог, контакти, графік роботи." />
+  <meta property="og:title" content="КУ «Пісківський терцентр»" />
+  <meta property="og:description" content="Соціальні послуги жителям Пісківської громади: догляд вдома, підтримка ветеранів, психолог, консультації, допомога сім’ям." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="uk_UA" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/emblem.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span>Пн–Чт 08:00–17:00 · Пт 08:00–15:45 (обід 12:00–13:00)</span>
+        <a href="tel:+380961230426">(096) 123-04-26</a>
+        <a href="mailto:trcentr_piskivka@ukr.net">trcentr_piskivka@ukr.net</a>
+      </div>
+      <button type="button" id="text-size-toggle" class="text-size-toggle" aria-pressed="false" aria-label="Збільшити розмір шрифту">
+        <span>А / А+</span>
+        <span>Більший шрифт</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="КУ «Пісківський терцентр» — на головну">
+        <img src="assets/img/emblem.svg" alt="Емблема КУ «Пісківський терцентр»" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-name">КУ «Пісківський терцентр»</span>
+          <span class="brand-sub">Пісківська селищна рада</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основна навігація">
+        <a href="#top" class="is-active">Головна</a>
+        <a href="#veterans">Ветеранам</a>
+        <a href="#psychologist">Психолог</a>
+        <a href="#services">Послуги</a>
+        <a href="#how-to">Як отримати</a>
+        <a href="#news">Новини</a>
+        <a href="#photos">Фото</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Головна інформація">
+      <div class="container">
+        <div class="hero-inner">
+          <span class="hero-eyebrow">Пісківська територіальна громада · Бучанський район</span>
+          <h1>Центр надання соціальних послуг населенню</h1>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <p class="hero-lead">
+            Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради» підтримує людей похилого віку, осіб з інвалідністю, сім’ї у складних життєвих обставинах, ветеранів, демобілізованих осіб і членів їхніх сімей.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+380961230426">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+              (096) 123-04-26
+            </a>
+            <a class="btn btn-outline-light" href="#services">Каталог 20 послуг</a>
+            <a class="btn btn-tg" href="https://t.me/+380961230426" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+              Telegram
+            </a>
+            <a class="btn btn-viber" href="viber://chat?number=%2B380961230426">Viber</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Access Strip -->
+    <div class="quick-strip">
+      <div class="container">
+        <div class="quick-grid">
+          <div class="quick-item">
+            <span class="quick-label">Адреса</span>
+            <a class="quick-value" href="https://www.google.com/maps/dir/?api=1&destination=50.697977,29.584233" target="_blank" rel="noopener noreferrer">с-ще Пісківка, вул. Шкільна, 33Д</a>
+            <span class="quick-sub">07820, Київська обл., Бучанський р-н</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label">Довідкова лінія</span>
+            <a class="quick-value" href="tel:+380961230426">(096) 123-04-26</a>
+            <span class="quick-sub">Стаціонарний: <a href="tel:+380447733222">(04477) 33222</a></span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label">Психолог</span>
+            <a class="quick-value" href="tel:+380507077868">(050) 707-78-68</a>
+            <span class="quick-sub">Запис за попереднім узгодженням</span>
+          </div>
+          <div class="quick-item">
+            <span class="quick-label">Графік роботи</span>
+            <span class="quick-value">Пн–Чт 08:00–17:00</span>
+            <span class="quick-sub">Пт 08:00–15:45 · обід 12:00–13:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Directions -->
+    <section class="section" id="directions">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Що ми робимо</div>
+          <h2>Основні напрями роботи</h2>
+          <p>Щоденна соціальна, побутова, психологічна та консультаційна допомога мешканцям Пісківської громади.</p>
+        </div>
+
+        <div class="directions-grid">
+          <article class="dir-card">
+            <span class="dir-num">1</span>
+            <div>
+              <h3>Догляд вдома</h3>
+              <p>Допомога людям похилого віку та особам з інвалідністю у повсякденному побуті.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">2</span>
+            <div>
+              <h3>Робота з сім’ями у СЖО</h3>
+              <p>Соціальна робота та супровід сімей у складних життєвих обставинах.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">3</span>
+            <div>
+              <h3>Натуральна допомога</h3>
+              <p>Практична підтримка речами, продуктами, засобами догляду та побутовими послугами.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">4</span>
+            <div>
+              <h3>Фізичний супровід</h3>
+              <p>Супровід осіб з інвалідністю у громадських місцях, установах і транспорті.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">5</span>
+            <div>
+              <h3>Інклюзивне навчання</h3>
+              <p>Супровід дітей з особливими освітніми потребами під час навчання.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">6</span>
+            <div>
+              <h3>Підтримка сімей з дітьми</h3>
+              <p>Родинам, які виховують дітей-сиріт і дітей, позбавлених батьківського піклування.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">7</span>
+            <div>
+              <h3>Цифрові навички</h3>
+              <p>Допомога в опануванні смартфонів, онлайн-сервісів та електронного зв’язку.</p>
+            </div>
+          </article>
+          <article class="dir-card">
+            <span class="dir-num">8</span>
+            <div>
+              <h3>Інформаційна підтримка</h3>
+              <p>Консультування щодо прав, пільг, програм допомоги та маршрутів звернення.</p>
+            </div>
+          </article>
+          <article class="dir-card dir-card--highlight">
+            <span class="dir-num">9</span>
+            <div>
+              <h3>Підтримка ветеранів</h3>
+              <p>Індивідуальний супровід ветеранів, демобілізованих осіб та членів їхніх сімей.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Veteran Support -->
+    <section class="section section-mist" id="veterans">
+      <div class="container">
+        <div class="split">
+          <div>
+            <div class="section-head" style="margin-bottom: 18px;">
+              <div class="section-kicker">Супровід захисників</div>
+              <h2>Підтримка ветеранів війни та їхніх родин</h2>
+              <p>
+                Шановні ветерани війни, члени сімей загиблих (померлих) та зниклих безвісти Захисників і Захисниць України Пісківської громади! У КУ «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради» працюють фахівці із супроводу ветеранів війни та демобілізованих осіб.
+              </p>
+            </div>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <h3>Оформлення документів та пільг</h3>
+                <p>Допомога у зборі документів, поданні заяв для встановлення статусів, призначення державних виплат, пільг і соціальних гарантій.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Першочергові консультації</h3>
+                <p>Оперативне роз’яснення щодо участі в державних, обласних і місцевих програмах підтримки: реабілітація, житлові програми, гранти на власну справу, навчання тощо.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Постійний контакт та супровід</h3>
+                <p>Регулярна комунікація, координація з державними установами, медичними закладами, ЦНАПом та громадськими організаціями для захисту ваших прав.</p>
+              </div>
+            </div>
+
+            <div class="specialist-grid">
+              <div class="specialist-card">
+                <div class="specialist-role">Фахівець із супроводу</div>
+                <div class="specialist-name">Анна</div>
+                <a class="specialist-phone" href="tel:+380965562843">096-556-28-43</a>
+              </div>
+              <div class="specialist-card">
+                <div class="specialist-role">Фахівець із супроводу</div>
+                <div class="specialist-name">Наталія</div>
+                <a class="specialist-phone" href="tel:+380975191055">097-519-10-55</a>
+              </div>
+              <div class="specialist-card">
+                <div class="specialist-role">Загальна довідка</div>
+                <div class="specialist-name">Терцентр</div>
+                <a class="specialist-phone" href="tel:+380961230426">096-123-04-26</a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="photo-frame" style="margin:0;">
+            <img src="assets/img/veterans.jpg" alt="Символічний стіл консультацій підтримки ветеранів у Пісківській громаді" width="960" height="720" loading="lazy" />
+            <figcaption class="photo-caption">Індивідуальний підхід і повага на кожному етапі повернення до цивільного життя. Адреса: с-ще Пісківка, вул. Шкільна, 33Д.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Psychologist -->
+    <section class="section section-surface" id="psychologist">
+      <div class="container">
+        <div class="split split--reverse">
+          <figure class="photo-frame" style="margin:0;">
+            <img src="assets/img/psychologist.jpg" alt="Спокійний світлий кабінет психологічної підтримки" width="960" height="720" loading="lazy" />
+            <figcaption class="photo-caption">Конфіденційні індивідуальні консультації для дорослих, батьків, дітей та родин ветеранів.</figcaption>
+          </figure>
+
+          <div>
+            <div class="section-head" style="margin-bottom: 12px;">
+              <div class="section-kicker">Психологічна допомога</div>
+              <h2>Психолог</h2>
+              <p>
+                У Центрі працює психолог, який надає підтримку жителям Пісківської громади: людям у складних життєвих обставинах, ветеранам, демобілізованим особам і членам їхніх сімей, сім’ям із дітьми, людям похилого віку та особам з інвалідністю.
+              </p>
+            </div>
+
+            <div class="psy-columns">
+              <div class="psy-box">
+                <h3>З яких питань можна звернутися</h3>
+                <ul>
+                  <li>тривога, напруження, емоційне виснаження;</li>
+                  <li>наслідки стресу та травматичних подій;</li>
+                  <li>труднощі адаптації до змін у житті;</li>
+                  <li>проблеми у сімейних стосунках і вихованні дітей;</li>
+                  <li>переживання втрати, самотності, невпевненості;</li>
+                  <li>підтримка ветеранів і їхніх сімей у переході до цивільного життя;</li>
+                  <li>потреба поговорити й отримати підтримку у складній ситуації.</li>
+                </ul>
+              </div>
+              <div class="psy-box">
+                <h3>Які послуги надає психолог</h3>
+                <ul>
+                  <li>індивідуальні психологічні консультації;</li>
+                  <li>первинна бесіда та визначення запиту;</li>
+                  <li>психологічна підтримка у кризових станах;</li>
+                  <li>допомога в подоланні стресу й тривоги;</li>
+                  <li>консультування батьків щодо дітей і сім’ї;</li>
+                  <li>підтримка ветеранів, демобілізованих і їхніх сімей;</li>
+                  <li>скерування до інших фахівців або служб за потреби;</li>
+                  <li>участь у мультидисциплінарній роботі Центру.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="cta-bar">
+              <div class="cta-bar-text">
+                <strong>Запис на консультацію</strong><br />
+                Час консультації узгоджується під час звернення. Пошта: <a href="mailto:trcentr_piskivka@ukr.net">trcentr_piskivka@ukr.net</a> · <a href="mailto:trcentrpiskivka@gmail.com">trcentrpiskivka@gmail.com</a>
+              </div>
+              <a class="btn btn-primary" href="tel:+380507077868">(050) 707-78-68</a>
+            </div>
+
+            <p class="notice-urgent">
+              <strong>Важливо:</strong> психологічна консультація не замінює медичну допомогу. Якщо стан загрожує життю або здоров’ю, негайно звертайтеся по екстрену допомогу — <strong>103</strong> або <strong>112</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Catalog -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Повний перелік</div>
+          <h2>Каталог соціальних послуг</h2>
+          <p>20 послуг у 4 категоріях. Скористайтеся пошуком або оберіть категорію, щоб швидко дізнатися, для кого послуга, де вона надається та на який строк.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="service-search" class="search-input" placeholder="Пошук послуги (наприклад: догляд, психолог, дрова, переклад, ВПО)..." aria-label="Пошук соціальної послуги" />
+          </div>
+          <span class="catalog-count" id="service-count">Показано: 20 із 20</span>
+        </div>
+
+        <div class="filter-pills" id="service-filters" role="group" aria-label="Фільтр за категоріями">
+          <button type="button" class="pill-btn is-active" data-cat="all">Усі (20)</button>
+          <button type="button" class="pill-btn" data-cat="info">Інформація та підтримка (7)</button>
+          <button type="button" class="pill-btn" data-cat="family">Сім’ї та діти (4)</button>
+          <button type="button" class="pill-btn" data-cat="care">Догляд і проживання (6)</button>
+          <button type="button" class="pill-btn" data-cat="crisis">Криза та адаптація (3)</button>
+        </div>
+
+        <div class="services-list" id="services-list"></div>
+
+        <details class="polozhennya-box">
+          <summary>Послуги, передбачені Положенням про Центр (13 позицій)</summary>
+          <ul class="polozhennya-list">
+            <li>підтримане проживання;</li>
+            <li>соціальна адаптація;</li>
+            <li>соціальна інтеграція та реінтеграція;</li>
+            <li>екстрене (кризове) втручання;</li>
+            <li>консультування;</li>
+            <li>соціальний супровід;</li>
+            <li>представництво інтересів;</li>
+            <li>посередництво (медіація);</li>
+            <li>соціальна профілактика;</li>
+            <li>переклад жестовою мовою;</li>
+            <li>догляд і виховання дітей в умовах, наближених до сімейних;</li>
+            <li>інформування;</li>
+            <li>транспортні послуги.</li>
+          </ul>
+          <p class="polozhennya-note">Фактичне надання послуг залежить від потреб громади, підстав і можливостей установи.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- How to Get a Service -->
+    <section class="section section-mist" id="how-to">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Покроковий порядок</div>
+          <h2>Як отримати соціальну послугу</h2>
+          <p>Простий маршрут від першого звернення до отримання необхідної підтримки.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-badge">Крок 1</span>
+            <h3>Звернення до Центру</h3>
+            <p>Зателефонуйте, напишіть у Telegram/Viber або завітайте особисто на вул. Шкільна, 33Д.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">Крок 2</span>
+            <h3>З’ясування обставин</h3>
+            <p>Фахівець уточнює життєву ситуацію та потреби людини або сім’ї.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">Крок 3</span>
+            <h3>Оцінка потреб</h3>
+            <p>Якщо це передбачено для обраної послуги, проводиться індивідуальна оцінка потреб.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">Крок 4</span>
+            <h3>Прийняття рішення</h3>
+            <p>Рішення оформлюється відповідно до порядку Кабінету Міністрів України.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-badge">Крок 5</span>
+            <h3>Надання послуги</h3>
+            <p>Соціальна послуга надається на підставі рішення та результатів оцінки потреб.</p>
+          </article>
+        </div>
+
+        <div class="steps-footer">
+          <span>Перелік необхідних документів залежить від конкретної послуги та вашої ситуації — уточніть перед візитом.</span>
+          <a class="btn btn-slate" href="tel:+380961230426">Подзвонити: (096) 123-04-26</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Актуальні події</div>
+          <h2>Новини громади та Центру</h2>
+          <p>Вичищені публікації про допомогу родинам, партнерство з благодійними фондами та роботу фахівців.</p>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card news-card--featured">
+            <div class="news-media">
+              <img src="assets/img/community.jpg" alt="Коробки з гуманітарною та продуктовою підтримкою для родин громади" width="960" height="720" loading="lazy" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <span class="news-date">16 грудня 2026</span>
+              <h3>У Пісківській громаді 25 родин ВПО зареєстрували на отримання зимової енергетичної підтримки від БФ «Карітас-Київ»</h3>
+              <p>У Пісківській територіальній громаді відбулася реєстрація внутрішньо переміщених осіб на отримання цільової грошової допомоги для проходження опалювального сезону. Підтримку в межах проєкту «Зимова енергетична підтримка домогосподарств, постраждалих від війни, у Київській та Одеській областях» надасть БО «Благодійний фонд «Карітас-Київ» за технічної підтримки БФ «Карітас України» та у співпраці з Карітас Австрії.</p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <span class="news-date">Подія громади</span>
+            <h3>Інформаційно-консультативний захід фахівців із супроводу ветеранів</h3>
+            <p>Фахівці із супроводу ветеранів війни, демобілізованих осіб та членів їхніх сімей провели інформаційно-консультативний захід у найбільш людних локаціях Пісківки. Розповіли про оформлення пільг, виплат, медичних і реабілітаційних послуг, працевлаштування, психологічної та правової підтримки.</p>
+            <div class="news-tags">Звертайтеся: вул. Шкільна, 33Д · <a href="tel:+380961230426">(096) 123-04-26</a></div>
+          </article>
+
+          <article class="news-card">
+            <span class="news-date">Партнерство</span>
+            <h3>Меморандум про співпрацю з «Карітас Фастів»</h3>
+            <p>Команда «Карітас Фастів» підписала меморандум про співпрацю з <a href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">КУ «Пісківський терцентр»</a>. Завдяки цьому партнерству жителі громади зможуть отримувати фахову психологічну, юридичну та соціальну підтримку, а також допомогу у відновленні та реінтеграції.</p>
+            <div class="news-tags">#Карітас_Фастів · #Карітас_України · #Пісківський_Терцентр</div>
+          </article>
+
+          <article class="news-card">
+            <span class="news-date">Благодійна допомога</span>
+            <h3>Співпрацюємо з благодійним фондом «Зростай в родині»</h3>
+            <p>40 сімей СЖО, родини зниклих безвісти й загиблих Захисників, а також прийомні сім’ї отримали продуктові набори та одяг. Надалі заплановано нові візити фонду з допомогою для підопічних терцентру.</p>
+            <div class="news-tags">#Пісківський_Терцентр · #соціальна_допомога · #підтримка</div>
+          </article>
+
+          <article class="news-card">
+            <span class="news-date">Підтримка родин</span>
+            <h3>Допомога від Фонду «Надія і дім для дітей»</h3>
+            <p>Фонд організував чотири ресурсні зустрічі з психологом для соціальних працівників, зустрічі для батьків дітей з інвалідністю та супервізію для персоналу. Понад 50 родин отримали продуктові набори, іграшки та засоби гігієни, а сім’ям у складних життєвих обставинах надали грошову допомогу по 21 000 грн на меблі, техніку або косметичний ремонт житла.</p>
+            <div class="news-tags">#Надія_і_дім_для_дітей · #Пісківський_Терцентр</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photos -->
+    <section class="section section-surface" id="photos">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Атмосфера центру</div>
+          <h2>Фото та заходи</h2>
+          <p>Світлини ключових напрямів нашої роботи. Усі фотографії вирівняні в єдиній сітці та відкриваються у повному розмірі.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-card" tabindex="0" data-full="assets/img/hero.jpg" data-caption="Центр надання соціальних послуг — Пісківська громада">
+            <img src="assets/img/hero.jpg" alt="Світла ілюстративна панорама центру громади серед сосен" width="1344" height="756" loading="lazy" />
+            <figcaption>
+              <strong>Центр громади</strong>
+              Соціальні послуги поруч із кожним мешканцем.
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" tabindex="0" data-full="assets/img/veterans.jpg" data-caption="Підтримка ветеранів війни, демобілізованих осіб та їхніх сімей">
+            <img src="assets/img/veterans.jpg" alt="Стіл консультацій підтримки ветеранів із синьо-жовтою стрічкою" width="960" height="720" loading="lazy" />
+            <figcaption>
+              <strong>Підтримка ветеранів</strong>
+              Індивідуальний супровід і допомога з документами.
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" tabindex="0" data-full="assets/img/psychologist.jpg" data-caption="Кабінет індивідуальних психологічних консультацій">
+            <img src="assets/img/psychologist.jpg" alt="Затишний кабінет психолога для індивідуальних зустрічей" width="960" height="720" loading="lazy" />
+            <figcaption>
+              <strong>Психологічна допомога</strong>
+              Спокійний та конфіденційний простір для підтримки.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-note">
+          <span>Більше актуальних фоторепортажів із заходів Центру публікується на нашій офіційній сторінці.</span>
+          <a class="btn btn-outline" href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">Фотоальбоми у Facebook →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Зв’яжіться з нами</div>
+          <h2>Контакти та реквізити</h2>
+          <p>Усі актуальні номери телефонів, електронні адреси, графік прийому та офіційні реквізити в одному місці.</p>
+        </div>
+
+        <div class="contacts-layout">
+          <div class="contact-card">
+            <h3>Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради»</h3>
+
+            <div class="contact-grid">
+              <div>
+                <div class="contact-label">Адреса</div>
+                <div>07820, Київська обл., Бучанський р-н,<br />селище Пісківка, вул. Шкільна, 33Д</div>
+              </div>
+              <div>
+                <div class="contact-label">Графік роботи</div>
+                <div>Пн–Чт: 08:00–17:00<br />Пт: 08:00–15:45<br />Обідня перерва: 12:00–13:00</div>
+              </div>
+              <div>
+                <div class="contact-label">Загальні телефони</div>
+                <div>Моб.: <a href="tel:+380961230426">(096) 123-04-26</a></div>
+                <div>Стац.: <a href="tel:+380447733222">(04477) 33222</a></div>
+                <div>Психолог: <a href="tel:+380507077868">(050) 707-78-68</a></div>
+              </div>
+              <div>
+                <div class="contact-label">Супровід ветеранів</div>
+                <div>Анна: <a href="tel:+380965562843">(096) 556-28-43</a></div>
+                <div>Наталія: <a href="tel:+380975191055">(097) 519-10-55</a></div>
+              </div>
+              <div style="grid-column: 1 / -1;">
+                <div class="contact-label">Електронна пошта</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px 20px;">
+                  <a href="mailto:trcentr_piskivka@ukr.net">trcentr_piskivka@ukr.net</a>
+                  <a href="mailto:trcentrpiskivka@gmail.com">trcentrpiskivka@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-buttons">
+              <a class="btn btn-slate" href="tel:+380961230426">Подзвонити</a>
+              <a class="btn btn-tg" href="https://t.me/+380961230426" target="_blank" rel="noopener noreferrer">Telegram</a>
+              <a class="btn btn-viber" href="viber://chat?number=%2B380961230426">Viber</a>
+              <a class="btn btn-outline" href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+
+            <div class="contact-meta">
+              <span><strong>Код ЄДРПОУ:</strong> 45740596</span>
+              <span><strong>Директор:</strong> Ярослав Клокун</span>
+              <span><strong>Засновник:</strong> Пісківська селищна рада</span>
+            </div>
+          </div>
+
+          <div class="map-panel">
+            <div class="map-header">
+              <h3>Як нас знайти — вул. Шкільна, 33Д</h3>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=50.697977,29.584233" target="_blank" rel="noopener noreferrer">Прокласти маршрут →</a>
+            </div>
+            <iframe
+              class="map-frame"
+              title="Карта розташування КУ «Пісківський терцентр» — селище Пісківка, вул. Шкільна, 33Д"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=50.697977,29.584233&z=15&output=embed">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Bank Details -->
+        <div class="bank-card">
+          <div class="bank-info">
+            <h3>Рахунок для оплати соціальних послуг вдома</h3>
+            <div><strong>Отримувач:</strong> КУ «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради»</div>
+            <div><strong>Банк:</strong> 820172, Держказначейська служба України, м. Київ, УДКСУ у Бородянському районі · <strong>ЄДРПОУ:</strong> 45740596</div>
+            <div><strong>Призначення платежу:</strong> Оплата за надання соціальних послуг вдома (Прізвище, ініціали) за (місяць, рік)</div>
+            <div class="iban" id="iban-value">UA908201720314241001201002438</div>
+          </div>
+          <button type="button" class="btn btn-slate" id="copy-iban-btn">Скопіювати IBAN</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>КУ «Пісківський терцентр»</strong>
+          <div>07820, Київська обл., Бучанський р-н, селище Пісківка, вул. Шкільна, 33Д</div>
+          <div>Тел.: <a style="color:#eaf2f7;" href="tel:+380961230426">(096) 123-04-26</a> · <a style="color:#eaf2f7;" href="tel:+380447733222">(04477) 33222</a></div>
+        </div>
+        <div class="footer-links" aria-label="Посилання у підвалі сайту">
+          <a href="#veterans">Ветеранам</a>
+          <a href="#psychologist">Психолог</a>
+          <a href="#services">Послуги</a>
+          <a href="#how-to">Як отримати</a>
+          <a href="#news">Новини</a>
+          <a href="#contacts">Контакти</a>
+          <a href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 КУ «Пісківський терцентр» · ЄДРПОУ 45740596</span>
+        <span>Засновник: Пісківська селищна рада</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Перегляд фотографії">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <button type="button" class="lightbox-close" id="lightbox-close">Закрити</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

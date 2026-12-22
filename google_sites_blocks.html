@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Повний комплект правок для Google Sites — КУ «Пісківський терцентр»</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .preview-frame {
+      width: 100%;
+      border: 0;
+      display: block;
+      background: #ffffff;
+      border-radius: 8px;
+    }
+    pre code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-5">
+    <!-- Header -->
+    <header class="space-y-3 border-b border-[var(--border)] pb-4">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-semibold">Готові правки та HTML-блоки для КУ «Пісківський терцентр»</h1>
+          <p class="text-sm text-[var(--muted-foreground)] mt-1">
+            Охоплює всі 8 сторінок сайту: виправлені одруки, чисті посилання, єдині клікабельні контакти та інтерактивний каталог із 20 послуг у кольорах сайту (<code class="px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">#576C7E</code>, <code class="px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">#74A4CB</code>, <code class="px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">#B79951</code>).
+          </p>
+        </div>
+        <div class="flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
+          <span class="inline-block w-3 h-3 rounded-full" style="background:#576C7E" title="#576C7E"></span>
+          <span class="inline-block w-3 h-3 rounded-full" style="background:#74A4CB" title="#74A4CB"></span>
+          <span class="inline-block w-3 h-3 rounded-full" style="background:#B79951" title="#B79951"></span>
+          <span class="inline-block w-3 h-3 rounded-full border border-[var(--border)]" style="background:#E6E7E7" title="#E6E7E7"></span>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <nav class="flex gap-2 overflow-x-auto pt-1 pb-1 whitespace-nowrap" id="tabs">
+        <button data-tab="checklist" class="tab-btn">Чек-лист правок</button>
+        <button data-tab="contact-buttons" class="tab-btn">1. Кнопки зв’язку</button>
+        <button data-tab="directions" class="tab-btn">2. Напрями роботи</button>
+        <button data-tab="catalog" class="tab-btn">3. Каталог 20 послуг</button>
+        <button data-tab="veterans" class="tab-btn">4. Ветеранам</button>
+        <button data-tab="psychologist" class="tab-btn">5. Психолог</button>
+        <button data-tab="news" class="tab-btn">6. Новини (вичищені)</button>
+        <button data-tab="steps" class="tab-btn">7. Як отримати</button>
+        <button data-tab="contact-card" class="tab-btn">8. Єдині контакти</button>
+      </nav>
+    </header>
+
+    <!-- Checklist Panel -->
+    <section id="checklist-panel" class="space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-semibold">Термінові правки в редакторі Google Sites</h2>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">5–10 хв</span>
+          </div>
+          <ul class="space-y-2 text-sm text-[var(--foreground)]">
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Послуги (шапка):</strong> змінити колір заголовка <code>Послуги</code> з темно-синього на <strong>білий</strong> (<code>#FFFFFF</code>) — зараз його майже не видно на темному фоні.</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Верхнє меню без «More»:</strong> скоротити назви <code>Підтримка ветеранів</code> → <code>Ветеранам</code> і <code>Як отримати послугу</code> → <code>Як отримати</code>, щоб усі 8 сторінок помістилися в один рядок.</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Однакові шапки на всіх сторінках:</strong> зробити <code>H1</code> (Заголовок), білий текст і підкреслення <code>#74A4CB</code> також на <code>Підтримка ветеранів</code>, <code>Як отримати послугу</code> і <code>Контакти</code> (зараз там дрібніший <code>H2</code> без лінії).</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Психолог:</strong> видалити дубльований заголовок <code>Психолог</code> під фото; виправити одрук <code>конссультації</code> → <code>консультації</code>.</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Контакти:</strong> у синій смузі над картою замінити <code>вул.Шкільна 33Д</code> на заголовок <code>Як нас знайти — вул. Шкільна, 33Д</code>.</span></li>
+          </ul>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-semibold">Зміст, фото та доступність</h2>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">якість сайту</span>
+          </div>
+          <ul class="space-y-2 text-sm text-[var(--foreground)]">
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Головна:</strong> прибрати зайву літеру/тег на початку вступного речення <code>H2</code>; поруч із зимовим фото будівлі поставити карту або коротку картку контактів, щоб прибрати порожнечу справа.</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Ветеранам:</strong> оновити стару назву установи (<code>Територіальному центрі...</code>) на офіційну <code>КУ «Центр надання соціальних послуг населенню...»</code> і виправити <code>33д</code> → <code>33Д</code>.</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Новини:</strong> замінити блок на <strong>№6 (вичищені новини)</strong> — прибрані одруки (<code>цільовоїгрошової</code>, <code>« «Зимоваенергетична</code>, <code>одяг .</code>), величезні сині/зелені абзаци замість заголовків і Facebook-трекінг (<code>__cft__[0]</code>). Додайте дати до 4 новин без дати!</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Фото (27 шт.):</strong> вирівняти всі ряди по 3 фото однакової ширини на білому фоні (прибрати темну смугу під 1-м рядом), додати короткі підписи подій і <code>alt</code>-текст (три крапки на фото → <em>Додати альтернативний текст</em>).</span></li>
+            <li class="flex gap-2"><input type="checkbox" class="mt-1 accent-[var(--primary)]"><span><strong>Новини (фото внизу):</strong> перевірити середнє фото в нижньому ряду (білий зріз знизу) і за потреби перезавантажити файл.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2 text-sm">
+        <div class="font-semibold">Куди вставити кожен із 8 готових HTML-блоків</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs text-[var(--muted-foreground)] pt-1">
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">1. Кнопки зв’язку</strong>Головна (замість широкої кнопки Telegram) та футер.</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">2. Напрями роботи</strong>Головна (замість списку із 9 пунктів).</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">3. Каталог 20 послуг</strong>Послуги (замість довгого тексту на ~10 тис. символів).</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">4. Ветеранам</strong>Сторінка «Підтримка ветеранів» (під фотографіями).</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">5. Психолог</strong>Сторінка «Психолог» (під 3 фотографіями).</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">6. Новини (вичищені)</strong>Сторінка «Новини» (текстова стрічка без одруків).</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">7. Як отримати</strong>Сторінка «Як отримати послугу».</div>
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]"><strong class="text-[var(--foreground)] block mb-0.5">8. Єдині контакти</strong>Контакти, низ Послуг, Як отримати, Головної.</div>
+        </div>
+      </div>
+
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 text-xs text-[var(--muted-foreground)] space-y-1">
+        <div class="font-medium text-[var(--foreground)]">Як вставити HTML-блок у Google Sites</div>
+        <p>Відкрийте редактор сайту → <strong>Вставити</strong> → <strong>Вставити код</strong> → вкладка <strong>Код вбудовування</strong> → вставте скопійований код → <strong>Далі</strong> → <strong>Вставити</strong> → розтягніть рамку на всю ширину сторінки та підтягніть нижній край без вертикального скролу.</p>
+      </div>
+    </section>
+
+    <!-- Block Panel -->
+    <main id="block-panel" class="hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 id="block-title" class="text-lg font-semibold"></h2>
+          <p id="block-desc" class="text-sm text-[var(--muted-foreground)] mt-0.5"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="toggle-view-btn" class="px-3 py-1.5 rounded-md text-sm font-medium bg-[var(--card)] border border-[var(--border)] hover:opacity-90 transition">Показати HTML-код</button>
+          <button id="copy-btn" class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition">Скопіювати код</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[var(--muted-foreground)]">
+        <span id="block-where"></span>
+        <span>•</span>
+        <span id="block-note"></span>
+      </div>
+
+      <section id="preview-wrapper" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-2">
+        <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] pb-1">
+          <span>Живий попередній перегляд (імітація білої сторінки Google Sites)</span>
+          <div class="flex items-center gap-1.5">
+            <button id="width-desktop" class="px-2 py-0.5 rounded border border-[var(--border)] text-[var(--foreground)] font-medium">ПК</button>
+            <button id="width-mobile" class="px-2 py-0.5 rounded border border-[var(--border)]">Телефон</button>
+          </div>
+        </div>
+        <div id="frame-container" class="mx-auto transition-all duration-200 border border-[var(--border)] rounded-lg overflow-hidden bg-white" style="max-width: 100%;">
+          <iframe id="preview-iframe" class="preview-frame" title="Попередній перегляд блоку"></iframe>
+        </div>
+      </section>
+
+      <section id="code-wrapper" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+        <div class="flex items-center justify-between px-4 py-2 border-b border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+          <span>HTML-код для вставки в Google Sites</span>
+          <span id="code-size"></span>
+        </div>
+        <pre class="p-4 overflow-x-auto text-[var(--code-foreground)]"><code id="code-content"></code></pre>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const S_CLOSE = '<' + '/script>';
+
+    const blocks = {
+      'contact-buttons': {
+        title: '1. Швидкі кнопки зв’язку',
+        desc: 'Замінює одну широку кнопку Telegram та неклікабельні підписи внизу. Усі номери та месенджери відкриваються в один клік.',
+        where: 'Куди вставити: Головна (замість «Зворотний зв’язок») і/або футер',
+        note: 'Висота рамки в Google Sites: ~120–150 px (ПК), ~280 px (моб.)',
+        height: 150,
+        mobileExtra: 180,
+        code: `<style>
+  .tc-actions {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+    gap: 10px;
+    padding: 6px 2px;
+    box-sizing: border-box;
+  }
+  .tc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: transform .12s ease, opacity .12s ease;
+    box-sizing: border-box;
+    text-align: center;
+    border: 1px solid transparent;
+  }
+  .tc-btn:hover { opacity: .9; transform: translateY(-1px); }
+  .tc-btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+  .tc-call { background: #576C7E; color: #ffffff; }
+  .tc-tg { background: #2A89C9; color: #ffffff; }
+  .tc-viber { background: #7360F2; color: #ffffff; }
+  .tc-mail { background: #E6E7E7; color: #212121; border-color: #cfd4d9; }
+  .tc-map { background: #ffffff; color: #476581; border-color: #74A4CB; }
+</style>
+<div class="tc-actions">
+  <a class="tc-btn tc-call" href="tel:+380961230426" target="_top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+    096 123 04 26
+  </a>
+  <a class="tc-btn tc-tg" href="https://t.me/+380961230426" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+    Telegram
+  </a>
+  <a class="tc-btn tc-viber" href="viber://chat?number=%2B380961230426" target="_top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    Viber
+  </a>
+  <a class="tc-btn tc-mail" href="mailto:trcentr_piskivka@ukr.net" target="_top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    Написати e-mail
+  </a>
+  <a class="tc-btn tc-map" href="https://www.google.com/maps/dir/?api=1&destination=50.697977,29.584233" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    Маршрут
+  </a>
+</div>`
+      },
+      'directions': {
+        title: '2. Картки «Основні напрями роботи»',
+        desc: 'Охайний блок із 9 карток замість простого списку на головній сторінці. Добре читається на телефоні та людьми старшого віку.',
+        where: 'Куди вставити: Головна (замість списку «Основні напрями роботи»)',
+        note: 'Висота рамки в Google Sites: ~340–370 px (ПК)',
+        height: 360,
+        mobileExtra: 520,
+        code: `<style>
+  .tc-dir-wrap {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    padding: 4px 2px;
+    box-sizing: border-box;
+    color: #212121;
+  }
+  .tc-dir-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #476581;
+  }
+  .tc-dir-head::before {
+    content: "";
+    width: 4px;
+    height: 22px;
+    background: #B79951;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .tc-dir-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+  }
+  .tc-dir-card {
+    background: #ffffff;
+    border: 1px solid #d9dfe5;
+    border-top: 3px solid #576C7E;
+    border-radius: 8px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-sizing: border-box;
+  }
+  .tc-dir-num {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #E8F4FF;
+    color: #476581;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .tc-dir-text { font-size: 14px; line-height: 1.45; color: #212121; margin: 0; }
+  .tc-dir-card--gold { border-top-color: #B79951; }
+  .tc-dir-card--gold .tc-dir-num { background: #f8f3e6; color: #876d2b; }
+</style>
+<div class="tc-dir-wrap">
+  <h2 class="tc-dir-head">Основні напрями роботи</h2>
+  <div class="tc-dir-grid">
+    <div class="tc-dir-card"><div class="tc-dir-num">1</div><p class="tc-dir-text"><strong>Догляд вдома</strong> — допомога людям похилого віку та особам з інвалідністю у побуті.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">2</div><p class="tc-dir-text"><strong>Робота з сім’ями у СЖО</strong> — соціальна робота із сім’ями у складних життєвих обставинах.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">3</div><p class="tc-dir-text"><strong>Натуральна допомога</strong> — практична підтримка найнеобхіднішим.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">4</div><p class="tc-dir-text"><strong>Фізичний супровід</strong> — супровід осіб з інвалідністю.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">5</div><p class="tc-dir-text"><strong>Інклюзивне навчання</strong> — супровід дітей під час інклюзивного навчання.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">6</div><p class="tc-dir-text"><strong>Підтримка сімей з дітьми</strong> — які виховують дітей-сиріт та дітей, позбавлених батьківського піклування.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">7</div><p class="tc-dir-text"><strong>Цифрові навички</strong> — допомога з опануванням смартфонів та онлайн-сервісів.</p></div>
+    <div class="tc-dir-card"><div class="tc-dir-num">8</div><p class="tc-dir-text"><strong>Інформаційна та консультаційна підтримка</strong> — роз’яснення прав і доступних послуг.</p></div>
+    <div class="tc-dir-card tc-dir-card--gold"><div class="tc-dir-num">9</div><p class="tc-dir-text"><strong>Підтримка ветеранів</strong> — допомога ветеранам, демобілізованим особам і членам їхніх сімей.</p></div>
+  </div>
+</div>`
+      },
+      'catalog': {
+        title: '3. Інтерактивний каталог усіх 20 соціальних послуг',
+        desc: 'Замінює довгий текст (~10 300 символів) на сторінці «Послуги». Має живий пошук, фільтри за 4 категоріями, акордеони з точним текстом усіх 20 послуг і згортаний список із 13 послуг за Положенням.',
+        where: 'Куди вставити: сторінка «Послуги» (замість суцільного тексту каталогу)',
+        note: 'Висота рамки в Google Sites: ~620–720 px (зручно прокручується всередині або збільште висоту)',
+        height: 620,
+        mobileExtra: 80,
+        code: `<style>
+  .tc-cat {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #212121;
+    box-sizing: border-box;
+    padding: 4px 2px;
+  }
+  .tc-cat-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .tc-cat-search {
+    flex: 1 1 240px;
+    padding: 10px 14px;
+    border: 1px solid #c5cdd6;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+  }
+  .tc-cat-search:focus { border-color: #576C7E; box-shadow: 0 0 0 2px rgba(116,164,203,.25); }
+  .tc-cat-count { font-size: 13px; color: #576C7E; font-weight: 600; white-space: nowrap; }
+  .tc-cat-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .tc-pill {
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid #cfd4d9;
+    background: #ffffff;
+    color: #2c4356;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .12s ease;
+  }
+  .tc-pill.active { background: #576C7E; color: #ffffff; border-color: #576C7E; }
+  .tc-cat-list { display: grid; gap: 8px; }
+  .tc-svc {
+    border: 1px solid #d9dfe5;
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+  }
+  .tc-svc summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2c4356;
+  }
+  .tc-svc summary::-webkit-details-marker { display: none; }
+  .tc-svc[open] summary { background: #f4f7fa; border-bottom: 1px solid #e2e7ec; }
+  .tc-svc-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .tc-svc-num {
+    min-width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #E8F4FF;
+    color: #476581;
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .tc-svc-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: #576C7E;
+    background: #E6E7E7;
+    padding: 3px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .tc-svc-body { padding: 12px 14px 14px; font-size: 13.5px; line-height: 1.5; color: #212121; }
+  .tc-svc-body p { margin: 0 0 10px; }
+  .tc-svc-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; background: #f7f9fb; padding: 10px 12px; border-radius: 6px; font-size: 12.5px; }
+  .tc-svc-meta strong { display: block; color: #576C7E; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 2px; }
+  .tc-empty { text-align: center; padding: 24px; color: #576C7E; font-size: 14px; border: 1px dashed #cfd4d9; border-radius: 8px; }
+  .tc-polozh { margin-top: 14px; border: 1px solid #d9dfe5; border-left: 4px solid #B79951; border-radius: 8px; background: #fbfaf7; }
+  .tc-polozh summary { cursor: pointer; padding: 11px 14px; font-size: 13.5px; font-weight: 700; color: #212121; }
+  .tc-polozh-list { margin: 0; padding: 0 18px 12px 32px; font-size: 13px; line-height: 1.55; columns: 2 220px; gap: 18px; }
+  .tc-polozh-note { margin: 0; padding: 0 14px 12px; font-size: 12px; color: #576C7E; font-style: italic; }
+</style>
+<div class="tc-cat">
+  <div class="tc-cat-top">
+    <input id="tc-q" class="tc-cat-search" type="search" placeholder="Пошук послуги (наприклад: догляд, психолог, дрова, ветерани)..." />
+    <span id="tc-count" class="tc-cat-count">Показано: 20 із 20</span>
+  </div>
+  <div class="tc-cat-filters" id="tc-filters">
+    <button class="tc-pill active" data-cat="all">Усі (20)</button>
+    <button class="tc-pill" data-cat="info">Інформація та підтримка (7)</button>
+    <button class="tc-pill" data-cat="family">Сім’ї та діти (4)</button>
+    <button class="tc-pill" data-cat="care">Догляд і проживання (6)</button>
+    <button class="tc-pill" data-cat="crisis">Криза та адаптація (3)</button>
+  </div>
+  <div class="tc-cat-list" id="tc-list"></div>
+  <details class="tc-polozh">
+    <summary>Послуги, передбачені Положенням про Центр (13 позицій)</summary>
+    <ul class="tc-polozh-list">
+      <li>підтримане проживання;</li>
+      <li>соціальна адаптація;</li>
+      <li>соціальна інтеграція та реінтеграція;</li>
+      <li>екстрене (кризове) втручання;</li>
+      <li>консультування;</li>
+      <li>соціальний супровід;</li>
+      <li>представництво інтересів;</li>
+      <li>посередництво (медіація);</li>
+      <li>соціальна профілактика;</li>
+      <li>переклад жестовою мовою;</li>
+      <li>догляд і виховання дітей в умовах, наближених до сімейних;</li>
+      <li>інформування;</li>
+      <li>транспортні послуги.</li>
+    </ul>
+    <p class="tc-polozh-note">Фактичне надання послуг залежить від потреб громади, підстав і можливостей установи.</p>
+  </details>
+</div>
+<script>
+(function(){
+  const catNames = {
+    info: 'Інформація та підтримка',
+    family: 'Сім’ї та діти',
+    care: 'Догляд і проживання',
+    crisis: 'Криза та адаптація'
+  };
+  const services = [
+    {n:1,c:'info',t:'Інформування',d:'Інформація про соціальний захист, надавачів послуг, умови отримання, тарифи, медичну, правову, адміністративну та іншу допомогу.',w:'вразливі групи; особи/сім’ї у складних життєвих обставинах.',p:'вдома/за місцем перебування, у приміщенні надавача, онлайн, телефоном.',s:'одноразово або екстрено.'},
+    {n:2,c:'info',t:'Консультування',d:'Допомога в аналізі життєвої ситуації, визначенні проблем і шляхів їх вирішення, складанні плану виходу зі складної ситуації; психологічне консультування; інформація про соціально безпечну поведінку.',w:'особи/сім’ї у складних життєвих обставинах.',p:'вдома, у приміщенні надавача, онлайн/телефоном.',s:'одноразово, тимчасово або екстрено.'},
+    {n:3,c:'info',t:'Посередництво',d:'Допомога у врегулюванні конфліктів і встановленні контактів з іншими сторонами для вирішення питань життєдіяльності або примирення.',w:'особи/сім’ї у складних життєвих обставинах.',p:'у приміщенні надавача або за погодженим місцем.',s:'тимчасово.'},
+    {n:4,c:'info',t:'Представництво інтересів',d:'Переговори від імені отримувача за його дорученням, допомога з документами, реєстрацією місця проживання, пошуком рідних, доступом до ресурсів і послуг, технічними засобами реабілітації.',w:'особи/сім’ї у складних життєвих обставинах.',p:'у приміщенні надавача або за місцем перебування отримувача.',s:'одноразово або тимчасово.'},
+    {n:5,c:'info',t:'Соціальна профілактика',d:'Навчання й просвіта, лекції, бесіди, акції, інформаційні матеріали, простір безпеки та розвитку, консультування, інформування про здоровий спосіб життя, профілактику хвороб, протиправної поведінки, дискримінації та толерантне ставлення до вразливих груп.',w:'вразливі групи; особи/сім’ї у складних життєвих обставинах.',p:'у приміщенні надавача, за місцем перебування, онлайн/телефоном.',s:'одноразово або тимчасово.'},
+    {n:6,c:'info',t:'Медіація',d:'Позасудова добровільна конфіденційна процедура за участі медіатора для попередження або врегулювання конфлікту/спору шляхом переговорів.',w:'вразливі групи; особи/сім’ї у складних життєвих обставинах.',p:'у приміщенні надавача або за погодженим місцем.',s:'тимчасово.'},
+    {n:7,c:'info',t:'Переклад жестовою мовою',d:'Переклад жестовою та словесною мовою під час відвідування адміністративних органів, соціальних, медичних, освітніх та інших установ, купівлі товарів, робіт і послуг.',w:'особи з порушеннями слуху та мовлення.',p:'за місцем перебування, проживання та в приміщенні надавача.',s:'тимчасово або постійно.'},
+    {n:8,c:'family',t:'Соціальний супровід сімей/осіб у СЖО',d:'Консультування, регулярні зустрічі/відвідування, моніторинг завдань, розвиток соціальних навичок, навичок виховання дітей і управління домогосподарством, психологічна підтримка.',w:'сім’ї у складних життєвих обставинах.',p:'вдома, у приміщенні надавача, за місцем перебування.',s:'тимчасово.'},
+    {n:9,c:'family',t:'Супровід сімей із дітьми-сиротами та дітьми, позбавленими батьківського піклування',d:'Підтримка клімату в сім’ї, адаптація дитини, умови для розвитку й виховання, захист прав дитини, навчання, родинні зв’язки, підготовка до самостійного життя.',w:'сім’ї, у яких виховуються діти-сироти та діти, позбавлені батьківського піклування.',p:'вдома, у приміщенні надавача, за місцем перебування.',s:'постійно або тимчасово.'},
+    {n:10,c:'family',t:'Догляд та виховання дітей в умовах, наближених до сімейних',d:'Проживання, харчування, одяг, взуття, інвентар, дозвілля, навички самообслуговування, виховання, розвиток здібностей, сприяння освітнім, медичним, реабілітаційним і соціальним послугам.',w:'діти-сироти та діти, позбавлені батьківського піклування; діти й молодь з інвалідністю; діти, щодо батьків яких ще не прийнято рішення про позбавлення батьківських прав.',p:'стаціонарно в приміщенні надавача.',s:'постійно або тимчасово.'},
+    {n:11,c:'family',t:'Супровід під час інклюзивного навчання',d:'Допомога в пересуванні, самообслуговуванні, комунікації, харчуванні, орієнтації у просторі та безпеці дітей у закладах дошкільної й загальної середньої освіти.',w:'діти з особливими освітніми потребами, зокрема діти з інвалідністю.',p:'за місцем перебування дитини, зокрема в закладі освіти.',s:'тимчасово або постійно.'},
+    {n:12,c:'care',t:'Підтримане проживання осіб похилого віку та осіб з інвалідністю',d:'Проживання, консультування, навички самообслуговування, розпорядок дня, медичний патронаж, допомога в господарстві, представництво інтересів, взаємодія зі службами.',w:'громадяни похилого віку; особи з інвалідністю.',p:'вдома/за місцем перебування або стаціонарно.',s:'постійно або тимчасово.'},
+    {n:13,c:'care',t:'Догляд вдома',d:'Самообслуговування, гігієна, годування, пересування, господарство, продукти, ліки, приготування їжі, прибирання, комунальні платежі, прання, дрібний ремонт одягу, виклик лікаря/служб, технічні засоби реабілітації, психологічна підтримка, інформування, представництво інтересів.',w:'особи похилого віку; діти й особи з інвалідністю; особи з тяжкими захворюваннями; особи з психічними та поведінковими порушеннями.',p:'за місцем проживання/перебування.',s:'постійно або тимчасово.'},
+    {n:14,c:'care',t:'Денний догляд',d:'Денне перебування, харчування, самообслуговування, гігієна, прийом ліків, годування, спостереження за здоров’ям, реабілітаційні послуги, навички самообслуговування, психологічна підтримка, соціально-трудова адаптація, денна зайнятість.',w:'особи похилого віку; особи з інвалідністю; особи з тяжкими захворюваннями; особи з психічними та поведінковими порушеннями.',p:'напівстаціонарно в приміщенні надавача.',s:'постійно або тимчасово.'},
+    {n:15,c:'care',t:'Надання притулку',d:'Ліжко-місце, комунально-побутові послуги, інвентар, одяг, взуття, харчування, умови для гігієни, збереження речей, взаємодія з іншими службами.',w:'бездомні особи; постраждалі від домашнього насильства; люди/сім’ї, які втратили житло через пожежу, стихійне лихо, катастрофу, бойові дії, терористичний акт, окупацію чи збройний конфлікт.',p:'стаціонарно в приміщенні надавача.',s:'постійно, тимчасово, одноразово або екстрено.'},
+    {n:16,c:'care',t:'Натуральна допомога',d:'Продукти, засоби гігієни й догляду, одяг, взуття, предмети першої необхідності, харчування, паливо, пошиття/ремонт одягу та взуття, перукарські послуги, прання, ремонтні роботи, обробіток ділянки, косіння трави, дрова, прибирання.',w:'малозабезпечені особи; громадяни похилого віку; особи з інвалідністю; люди з тяжкими/невиліковними хворобами або потребою паліативної допомоги; постраждалі від пожежі, лиха, катастрофи, бойових дій тощо; бездомні особи; особи після відбування покарання; біженці/шукачі притулку.',p:'вдома/за місцем перебування або поза приміщенням надавача.',s:'тимчасово, постійно або одноразово.'},
+    {n:17,c:'care',t:'Фізичний супровід осіб з інвалідністю',d:'Допомога при переміщенні у громадських місцях і транспорті, відвідуванні органів влади, установ, закладів освіти, медичних, соціальних і реабілітаційних послуг, купівлі товарів і послуг, заповненні бланків, написанні заяв, читанні інформації.',w:'особи з інвалідністю, зокрема з порушеннями зору, опорно-рухового апарату, інтелектуальними, психічними та поведінковими порушеннями.',p:'за місцем перебування та поза приміщенням надавача.',s:'тимчасово, постійно або одноразово.'},
+    {n:18,c:'crisis',t:'Екстрене (кризове) втручання',d:'Перша психологічна допомога, консультування, інформування, представництво інтересів, допомога в отриманні правової, медичної допомоги, притулку тощо.',w:'постраждалі від домашнього насильства, торгівлі людьми, пожежі, стихійного лиха, катастрофи, бойових дій, терористичного акта, збройного конфлікту, окупації.',p:'за місцем проживання/перебування, у приміщенні надавача, поза ним.',s:'екстрено або одноразово.'},
+    {n:19,c:'crisis',t:'Соціальна адаптація',d:'Соціальні навички, представництво інтересів, корекція психологічного стану, психологічна підтримка, посередництво, консультування, документи, працевлаштування, родинні зв’язки, клуби за інтересами й активного довголіття, денна зайнятість, групи самодопомоги.',w:'особи похилого віку; діти й дорослі з інвалідністю; люди з інтернатних закладів; учасники бойових дій; особи після відбування покарання.',p:'вдома, у приміщенні надавача, на робочому місці.',s:'постійно або тимчасово.'},
+    {n:20,c:'crisis',t:'Соціальна інтеграція та реінтеграція',d:'Документи, реєстрація, житло, працевлаштування, психологічна підтримка, родинні зв’язки, групи самодопомоги, переклад, вивчення державної мови, зв’язки з національно-культурними організаціями.',w:'внутрішньо переміщені особи; постраждалі від торгівлі людьми; бездомні особи; біженці; шукачі притулку; національні меншини; люди з інтернатних закладів.',p:'у приміщенні надавача або за місцем проживання/перебування.',s:'тимчасово.'}
+  ];
+  let activeCat = 'all';
+  const qEl = document.getElementById('tc-q');
+  const listEl = document.getElementById('tc-list');
+  const countEl = document.getElementById('tc-count');
+  const pills = document.querySelectorAll('.tc-pill');
+  function draw(){
+    const q = qEl.value.trim().toLowerCase();
+    const filtered = services.filter(s => {
+      if (activeCat !== 'all' && s.c !== activeCat) return false;
+      if (!q) return true;
+      return (s.t + ' ' + s.d + ' ' + s.w + ' ' + s.p + ' ' + s.s).toLowerCase().includes(q);
+    });
+    countEl.textContent = 'Показано: ' + filtered.length + ' із ' + services.length;
+    if (!filtered.length) {
+      listEl.innerHTML = '<div class="tc-empty">За вашим запитом послуг не знайдено. Спробуйте інше слово або скиньте фільтр.</div>';
+      return;
+    }
+    listEl.innerHTML = filtered.map(s =>
+      '<details class="tc-svc"' + (q ? ' open' : '') + '>' +
+        '<summary>' +
+          '<span class="tc-svc-left"><span class="tc-svc-num">' + s.n + '</span><span>' + s.t + '</span></span>' +
+          '<span class="tc-svc-tag">' + catNames[s.c] + '</span>' +
+        '</summary>' +
+        '<div class="tc-svc-body">' +
+          '<p>' + s.d + '</p>' +
+          '<div class="tc-svc-meta">' +
+            '<div><strong>Для кого</strong>' + s.w + '</div>' +
+            '<div><strong>Де надається</strong>' + s.p + '</div>' +
+            '<div><strong>Строк</strong>' + s.s + '</div>' +
+          '</div>' +
+        '</div>' +
+      '</details>'
+    ).join('');
+  }
+  qEl.addEventListener('input', draw);
+  pills.forEach(btn => btn.addEventListener('click', () => {
+    activeCat = btn.dataset.cat;
+    pills.forEach(b => b.classList.toggle('active', b === btn));
+    draw();
+  }));
+  draw();
+})();
+` + S_CLOSE
+      },
+      'veterans': {
+        title: '4. Оновлений блок «Підтримка ветеранів»',
+        desc: 'Виправлено стару назву установи, регістр адреси (33Д), додано прямі клікабельні кнопки дзвінків фахівців Анни (096-556-28-43) та Наталії (097-519-10-55), загальний номер і обидві пошти.',
+        where: 'Куди вставити: сторінка «Підтримка ветеранів» (під 2 фотографіями)',
+        note: 'Висота рамки в Google Sites: ~440–480 px (ПК)',
+        height: 470,
+        mobileExtra: 260,
+        code: `<style>
+  .tc-vet {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #212121;
+    box-sizing: border-box;
+    padding: 4px 2px;
+  }
+  .tc-vet-intro {
+    background: #f8f5ec;
+    border-left: 4px solid #B79951;
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin-bottom: 14px;
+  }
+  .tc-vet-intro strong { color: #212121; }
+  .tc-vet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .tc-vet-card {
+    background: #ffffff;
+    border: 1px solid #d9dfe5;
+    border-top: 3px solid #B79951;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .tc-vet-card h3 { margin: 0 0 6px; font-size: 15px; color: #2c4356; }
+  .tc-vet-contacts {
+    background: #E6E7E7;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    align-items: center;
+  }
+  .tc-vet-person {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 11px 14px;
+    border: 1px solid #cfd4d9;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .tc-vet-role { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #576C7E; font-weight: 700; }
+  .tc-vet-person a { color: #3072AF; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .tc-vet-person a:hover { text-decoration: underline; }
+  .tc-vet-foot {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #4a5568;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+  .tc-vet-foot a { color: #3072AF; text-decoration: none; font-weight: 600; }
+</style>
+<div class="tc-vet">
+  <div class="tc-vet-intro">
+    <strong>Шановні ветерани війни, члени сімей загиблих (померлих) та зниклих безвісти Захисників і Захисниць України Пісківської громади!</strong><br>
+    У КУ «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради» працюють фахівці із супроводу ветеранів війни та демобілізованих осіб. Ми поруч, щоб шлях повернення до цивільного життя та вирішення нагальних питань був зрозумілим і комфортним для вас та ваших родин.
+  </div>
+  <div class="tc-vet-grid">
+    <div class="tc-vet-card">
+      <h3>Оформлення документів та пільг</h3>
+      Допомога у зборі документів, поданні заяв для встановлення статусів, призначення державних виплат, пільг та соціальних гарантій.
+    </div>
+    <div class="tc-vet-card">
+      <h3>Першочергові консультації</h3>
+      Роз’яснення щодо участі в державних, обласних та місцевих програмах підтримки (реабілітація, житлові програми, гранти на власну справу, навчання тощо).
+    </div>
+    <div class="tc-vet-card">
+      <h3>Постійний контакт та супровід</h3>
+      Регулярна комунікація, координація з державними установами, медичними закладами, ЦНАПом та громадськими організаціями для захисту ваших прав.
+    </div>
+  </div>
+  <div class="tc-vet-contacts">
+    <div class="tc-vet-person">
+      <span class="tc-vet-role">Фахівець із супроводу — Анна</span>
+      <a href="tel:+380965562843" target="_top">096-556-28-43</a>
+    </div>
+    <div class="tc-vet-person">
+      <span class="tc-vet-role">Фахівець із супроводу — Наталія</span>
+      <a href="tel:+380975191055" target="_top">097-519-10-55</a>
+    </div>
+    <div class="tc-vet-person">
+      <span class="tc-vet-role">Загальний телефон для довідок</span>
+      <a href="tel:+380961230426" target="_top">096-123-04-26</a>
+    </div>
+  </div>
+  <div class="tc-vet-foot">
+    <span><strong>Адреса:</strong> с-ще Пісківка, вул. Шкільна, 33Д</span>
+    <span><strong>Пошта:</strong> <a href="mailto:trcentr_piskivka@ukr.net" target="_top">trcentr_piskivka@ukr.net</a> / <a href="mailto:trcentrpiskivka@gmail.com" target="_top">trcentrpiskivka@gmail.com</a></span>
+    <span><strong>Графік:</strong> Пн–Чт 08:00–17:00; Пт 08:00–15:45 (обід 12:00–13:00)</span>
+  </div>
+</div>`
+      },
+      'psychologist': {
+        title: '5. Оновлений блок «Психолог»',
+        desc: 'Прибрано дубль заголовка, виправлено одрук «конссультації» → «консультації», структуровано запити й послуги у 2 колонки, телефон (050) 707-78-68 та пошти клікабельні, екстрена примітка помітно виділена.',
+        where: 'Куди вставити: сторінка «Психолог» (під 3 фотографіями)',
+        note: 'Висота рамки в Google Sites: ~480–520 px (ПК)',
+        height: 510,
+        mobileExtra: 290,
+        code: `<style>
+  .tc-psy {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #212121;
+    box-sizing: border-box;
+    padding: 4px 2px;
+  }
+  .tc-psy-lead {
+    font-size: 14.5px;
+    line-height: 1.55;
+    margin: 0 0 14px;
+    padding: 14px 16px;
+    background: #f4f7fa;
+    border-left: 4px solid #74A4CB;
+    border-radius: 6px;
+  }
+  .tc-psy-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .tc-psy-box {
+    border: 1px solid #d9dfe5;
+    border-radius: 8px;
+    padding: 14px 16px;
+    background: #ffffff;
+  }
+  .tc-psy-box h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: #476581;
+    border-bottom: 2px solid #E8F4FF;
+    padding-bottom: 6px;
+  }
+  .tc-psy-box ul { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.55; }
+  .tc-psy-box li { margin-bottom: 4px; }
+  .tc-psy-cta {
+    background: #576C7E;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .tc-psy-cta-info { font-size: 13.5px; line-height: 1.5; max-width: 600px; }
+  .tc-psy-cta-info a { color: #E8F4FF; font-weight: 600; text-decoration: none; }
+  .tc-psy-cta-info a:hover { text-decoration: underline; }
+  .tc-psy-btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #2c4356;
+    text-decoration: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .tc-psy-warn {
+    font-size: 12.5px;
+    line-height: 1.45;
+    background: #fff5f5;
+    border: 1px solid #f0c2c2;
+    border-left: 4px solid #c53030;
+    color: #63171b;
+    padding: 10px 14px;
+    border-radius: 6px;
+  }
+</style>
+<div class="tc-psy">
+  <p class="tc-psy-lead">У Центрі працює психолог, який надає психологічну підтримку жителям Пісківської громади: людям у складних життєвих обставинах, ветеранам, демобілізованим особам і членам їхніх сімей, сім’ям із дітьми, людям похилого віку та особам з інвалідністю.</p>
+  <div class="tc-psy-cols">
+    <div class="tc-psy-box">
+      <h3>З яких питань можна звернутися</h3>
+      <ul>
+        <li>тривога, напруження, емоційне виснаження;</li>
+        <li>наслідки стресу та травматичних подій;</li>
+        <li>труднощі адаптації до змін у житті;</li>
+        <li>проблеми у сімейних стосунках і вихованні дітей;</li>
+        <li>переживання втрати, самотності, невпевненості;</li>
+        <li>підтримка ветеранів, демобілізованих осіб і членів їхніх сімей у період переходу до цивільного життя;</li>
+        <li>потреба поговорити й отримати підтримку у складній ситуації.</li>
+      </ul>
+    </div>
+    <div class="tc-psy-box">
+      <h3>Які послуги надає психолог</h3>
+      <ul>
+        <li>індивідуальні психологічні консультації;</li>
+        <li>первинна бесіда та визначення запиту;</li>
+        <li>психологічна підтримка у кризових станах;</li>
+        <li>допомога в подоланні стресу, тривоги та емоційного напруження;</li>
+        <li>консультування батьків щодо дітей і сімейних стосунків;</li>
+        <li>підтримка ветеранів, демобілізованих осіб і членів їхніх сімей;</li>
+        <li>рекомендації щодо подальшої допомоги та, за потреби, скерування до інших фахівців або служб;</li>
+        <li>участь у мультидисциплінарній роботі Центру під час супроводу осіб і сімей.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tc-psy-cta">
+    <div class="tc-psy-cta-info">
+      <strong>Запис на консультацію психолога</strong><br>
+      Адреса: 07820, с-ще Пісківка, вул. Шкільна, 33Д • Пн–Чт 08:00–17:00; Пт 08:00–15:45 (обід 12:00–13:00)<br>
+      Пошта: <a href="mailto:trcentr_piskivka@ukr.net" target="_top">trcentr_piskivka@ukr.net</a> · <a href="mailto:trcentrpiskivka@gmail.com" target="_top">trcentrpiskivka@gmail.com</a><br>
+      <em>Час консультації узгоджується під час звернення.</em>
+    </div>
+    <a class="tc-psy-btn" href="tel:+380507077868" target="_top">Записатися: (050) 707-78-68</a>
+  </div>
+  <div class="tc-psy-warn">
+    <strong>Примітка:</strong> психологічна консультація не замінює медичну допомогу. Якщо стан загрожує життю або здоров’ю, негайно звертайтеся по екстрену допомогу (103 / 112).
+  </div>
+</div>`
+      },
+      'news': {
+        title: '6. Вичищена стрічка «Новини» (5 публікацій)',
+        desc: 'Виправлено всі одруки й лапки («цільовоїгрошової», ««Зимоваенергетична», «одяг .»), прибрано трекінгові посилання Facebook (__cft__[0]), повернуто нормальні заголовки й єдиний колір тексту.',
+        where: 'Куди вставити: сторінка «Новини» (фото залиште над або під відповідними картками)',
+        note: 'Порада: допишіть дати в тегах «Додайте дату» прямо в коді',
+        height: 620,
+        mobileExtra: 260,
+        code: `<style>
+  .tc-news {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #212121;
+    display: grid;
+    gap: 14px;
+    padding: 4px 2px;
+    box-sizing: border-box;
+  }
+  .tc-post {
+    border: 1px solid #d9dfe5;
+    border-left: 4px solid #576C7E;
+    border-radius: 8px;
+    padding: 16px 18px;
+    background: #ffffff;
+  }
+  .tc-post-date {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #576C7E;
+    background: #E8F4FF;
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .tc-post h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.35;
+    color: #2c4356;
+  }
+  .tc-post p { margin: 0 0 8px; font-size: 14px; line-height: 1.55; }
+  .tc-post p:last-child { margin-bottom: 0; }
+  .tc-post-tags { font-size: 12.5px; color: #576C7E; margin-top: 8px; }
+  .tc-post a { color: #3072AF; text-decoration: none; font-weight: 600; }
+  .tc-post a:hover { text-decoration: underline; }
+</style>
+<div class="tc-news">
+  <article class="tc-post">
+    <span class="tc-post-date">16 грудня 2026</span>
+    <h3>У Пісківській громаді 25 родин ВПО зареєстрували на отримання зимової енергетичної підтримки від БФ «Карітас-Київ»</h3>
+    <p>У Пісківській територіальній громаді відбулася реєстрація внутрішньо переміщених осіб на отримання цільової грошової допомоги для проходження опалювального сезону. Підтримку в межах проєкту «Зимова енергетична підтримка домогосподарств, постраждалих від війни, у Київській та Одеській областях» надасть благодійна організація «Благодійний фонд «Карітас-Київ» за технічної підтримки БФ «Карітас України» та у співпраці з Карітас Австрії.</p>
+  </article>
+
+  <article class="tc-post">
+    <span class="tc-post-date">Додайте дату</span>
+    <h3>Інформаційно-консультативний захід фахівців із супроводу ветеранів</h3>
+    <p>Фахівці із супроводу ветеранів війни, демобілізованих осіб та членів їхніх сімей КУ «Центр надання соціальних послуг населенню Пісківської селищної ради» вчергове провели інформаційно-консультативний захід для мешканців громади в найбільш людних локаціях селища.</p>
+    <p>Фахівці розповідали про основні напрями роботи, можливості отримання допомоги та переваги офіційного супроводу — зокрема щодо оформлення пільг, соціальних виплат, медичних і реабілітаційних послуг, працевлаштування, психологічної та правової підтримки, а також взаємодії з органами влади.</p>
+    <p>Не залишайтеся зі своїми питаннями наодинці — звертайтеся: с-ще Пісківка, вул. Шкільна, 33Д • тел.: <a href="tel:+380961230426" target="_top">096-123-04-26</a>.</p>
+  </article>
+
+  <article class="tc-post">
+    <span class="tc-post-date">Додайте дату</span>
+    <h3>Меморандум про співпрацю з «Карітас Фастів»</h3>
+    <p>Команда «Карітас Фастів» підписала меморандум про співпрацю з <a href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">КУ «Пісківський терцентр»</a>. Це ще один вагомий крок до спільної та системної підтримки вразливих категорій населення, військових, ветеранів та їхніх родин.</p>
+    <p>Завдяки цьому партнерству жителі громади зможуть отримувати фахову психологічну, юридичну та соціальну підтримку, а також допомогу у відновленні та реінтеграції.</p>
+    <div class="tc-post-tags">#Карітас_Фастів · #Карітас_України · #Пісківський_Терцентр · #соціальна_допомога · #підтримка</div>
+  </article>
+
+  <article class="tc-post">
+    <span class="tc-post-date">Додайте дату</span>
+    <h3>Співпрацюємо з благодійним фондом «Зростай в родині»</h3>
+    <p>40 сімей СЖО, родини зниклих безвісти й загиблих Захисників, а також прийомні сім’ї отримали продуктові набори та одяг. Надалі заплановано нові візити фонду з допомогою для підопічних терцентру.</p>
+    <div class="tc-post-tags">#Пісківський_Терцентр · #соціальна_допомога · #підтримка</div>
+  </article>
+
+  <article class="tc-post">
+    <span class="tc-post-date">Додайте дату</span>
+    <h3>Підтримка від Фонду «Надія і дім для дітей»</h3>
+    <p>Щиро вдячні Фонду «Надія і дім для дітей» за організацію чотирьох ресурсних зустрічей із психологом для працівників соціальної сфери, зустрічі для батьків дітей з інвалідністю та проведення супервізії для персоналу. Ці заходи допомогли працівникам відновити внутрішні ресурси, краще справлятися з емоційним навантаженням і запобігати професійному вигоранню.</p>
+    <p>Понад 50 родин (сім’ї, де виховуються діти з інвалідністю, ВПО, діти під опікою та сім’ї у СЖО) отримали продуктові набори, іграшки та засоби гігієни. Окремо родинам у складних життєвих обставинах надали грошову допомогу по 21 000 грн на придбання меблів, побутової техніки чи необхідний косметичний ремонт житла.</p>
+    <div class="tc-post-tags">#Надія_і_дім_для_дітей · #Пісківський_Терцентр · #соціальна_допомога · #підтримка</div>
+  </article>
+</div>`
+      },
+      'steps': {
+        title: '7. Покрокова схема «Як отримати послугу»',
+        desc: '5 чітких кроків із кнопкою дзвінка на мобільний (на цій сторінці раніше був лише стаціонарний номер).',
+        where: 'Куди вставити: сторінка «Як отримати послугу»',
+        note: 'Висота рамки в Google Sites: ~260–300 px (ПК)',
+        height: 290,
+        mobileExtra: 440,
+        code: `<style>
+  .tc-steps-wrap {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    padding: 4px 2px;
+    box-sizing: border-box;
+    color: #212121;
+  }
+  .tc-steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 12px;
+  }
+  .tc-step {
+    background: #ffffff;
+    border: 1px solid #d9dfe5;
+    border-radius: 10px;
+    padding: 16px 14px;
+    box-sizing: border-box;
+  }
+  .tc-step-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #576C7E;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .tc-step-title { margin: 0 0 6px; font-size: 15px; font-weight: 700; color: #212121; line-height: 1.3; }
+  .tc-step-text { margin: 0; font-size: 13px; line-height: 1.45; color: #4a5568; }
+  .tc-steps-note {
+    margin-top: 12px;
+    background: #E8F4FF;
+    border-left: 4px solid #74A4CB;
+    border-radius: 6px;
+    padding: 11px 14px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: #2c4356;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .tc-steps-cta {
+    display: inline-block;
+    background: #576C7E;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .tc-steps-cta:hover { opacity: .9; }
+</style>
+<div class="tc-steps-wrap">
+  <div class="tc-steps-grid">
+    <div class="tc-step"><div class="tc-step-badge">Крок 1</div><h3 class="tc-step-title">Звернення до Центру</h3><p class="tc-step-text">Зателефонуйте, напишіть у месенджер або зверніться особисто за адресою вул. Шкільна, 33Д.</p></div>
+    <div class="tc-step"><div class="tc-step-badge">Крок 2</div><h3 class="tc-step-title">З’ясування потреб</h3><p class="tc-step-text">Фахівець уточнює життєві обставини та визначає, яка саме підтримка потрібна.</p></div>
+    <div class="tc-step"><div class="tc-step-badge">Крок 3</div><h3 class="tc-step-title">Оцінка потреб</h3><p class="tc-step-text">За потреби проводиться оцінка індивідуальних потреб людини чи сім’ї.</p></div>
+    <div class="tc-step"><div class="tc-step-badge">Крок 4</div><h3 class="tc-step-title">Прийняття рішення</h3><p class="tc-step-text">Рішення оформлюється відповідно до порядку Кабінету Міністрів України.</p></div>
+    <div class="tc-step"><div class="tc-step-badge">Крок 5</div><h3 class="tc-step-title">Надання послуги</h3><p class="tc-step-text">Ви отримуєте соціальну послугу на підставі рішення та результатів оцінки потреб.</p></div>
+  </div>
+  <div class="tc-steps-note">
+    <span>Перелік необхідних документів залежить від конкретної послуги та вашої ситуації. Уточніть перед візитом.</span>
+    <a class="tc-steps-cta" href="tel:+380961230426" target="_top">Подзвонити: 096 123 04 26</a>
+  </div>
+</div>`
+      },
+      'contact-card': {
+        title: '8. Єдина картка контактів і реквізитів',
+        desc: 'Усі контакти сайту в одному місці: загальний, стаціонарний, психолог, фахівці із супроводу ветеранів, обидві пошти (клікабельні), графік, ЄДРПОУ, директор, засновник і кнопка маршруту.',
+        where: 'Куди вставити: сторінка «Контакти» та низ «Головної», «Послуг», «Як отримати послугу»',
+        note: 'Висота рамки в Google Sites: ~300–330 px (ПК)',
+        height: 320,
+        mobileExtra: 260,
+        code: `<style>
+  .tc-cc {
+    font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #E6E7E7;
+    border-radius: 10px;
+    padding: 20px;
+    color: #212121;
+    box-sizing: border-box;
+  }
+  .tc-cc-title {
+    margin: 0 0 14px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2c4356;
+    line-height: 1.35;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #74A4CB;
+  }
+  .tc-cc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px 20px;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .tc-cc-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #576C7E;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+  .tc-cc a { color: #3072AF; text-decoration: none; font-weight: 600; }
+  .tc-cc a:hover { text-decoration: underline; }
+  .tc-cc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #cfd4d9;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    font-size: 13px;
+    color: #4a5568;
+  }
+  .tc-cc-meta strong { color: #212121; }
+</style>
+<div class="tc-cc">
+  <h2 class="tc-cc-title">Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради»</h2>
+  <div class="tc-cc-grid">
+    <div>
+      <div class="tc-cc-label">Адреса</div>
+      <div>07820, Київська обл., Бучанський р-н,<br>селище Пісківка, вул. Шкільна, 33Д</div>
+      <div style="margin-top:4px;"><a href="https://www.google.com/maps/dir/?api=1&destination=50.697977,29.584233" target="_blank" rel="noopener noreferrer">Прокласти маршрут →</a></div>
+    </div>
+    <div>
+      <div class="tc-cc-label">Загальні телефони</div>
+      <div>Моб.: <a href="tel:+380961230426" target="_top">(096) 123-04-26</a> <span style="color:#576C7E;font-size:12px;">(Viber / Telegram)</span></div>
+      <div>Стац.: <a href="tel:+380447733222" target="_top">(04477) 33222</a></div>
+      <div>Психолог: <a href="tel:+380507077868" target="_top">(050) 707-78-68</a></div>
+    </div>
+    <div>
+      <div class="tc-cc-label">Супровід ветеранів</div>
+      <div>Анна: <a href="tel:+380965562843" target="_top">(096) 556-28-43</a></div>
+      <div>Наталія: <a href="tel:+380975191055" target="_top">(097) 519-10-55</a></div>
+    </div>
+    <div>
+      <div class="tc-cc-label">Пошта та графік</div>
+      <div><a href="mailto:trcentr_piskivka@ukr.net" target="_top">trcentr_piskivka@ukr.net</a></div>
+      <div><a href="mailto:trcentrpiskivka@gmail.com" target="_top">trcentrpiskivka@gmail.com</a></div>
+      <div style="margin-top:4px;font-size:12.5px;color:#4a5568;">Пн–Чт 08:00–17:00; Пт 08:00–15:45<br>Обід: 12:00–13:00</div>
+    </div>
+  </div>
+  <div class="tc-cc-meta">
+    <span><strong>Код ЄДРПОУ:</strong> 45740596</span>
+    <span><strong>Директор:</strong> Ярослав Клокун</span>
+    <span><strong>Засновник:</strong> Пісківська селищна рада</span>
+    <span><a href="https://www.facebook.com/profile.php?id=61575938597040" target="_blank" rel="noopener noreferrer">Facebook-сторінка</a></span>
+  </div>
+</div>`
+      }
+    };
+
+    let currentTab = 'checklist';
+    let showCode = false;
+
+    const tabs = document.querySelectorAll('.tab-btn');
+    const checklistPanel = document.getElementById('checklist-panel');
+    const blockPanel = document.getElementById('block-panel');
+    const titleEl = document.getElementById('block-title');
+    const descEl = document.getElementById('block-desc');
+    const whereEl = document.getElementById('block-where');
+    const noteEl = document.getElementById('block-note');
+    const iframeEl = document.getElementById('preview-iframe');
+    const codeEl = document.getElementById('code-content');
+    const codeSizeEl = document.getElementById('code-size');
+    const previewWrapper = document.getElementById('preview-wrapper');
+    const codeWrapper = document.getElementById('code-wrapper');
+    const toggleViewBtn = document.getElementById('toggle-view-btn');
+    const copyBtn = document.getElementById('copy-btn');
+    const frameContainer = document.getElementById('frame-container');
+    const widthDesktop = document.getElementById('width-desktop');
+    const widthMobile = document.getElementById('width-mobile');
+
+    function renderTab(tabId) {
+      currentTab = tabId;
+      tabs.forEach(btn => {
+        const active = btn.dataset.tab === tabId;
+        btn.className = active
+          ? 'tab-btn px-3 py-1.5 rounded-md text-sm font-medium border transition bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent'
+          : 'tab-btn px-3 py-1.5 rounded-md text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-90 transition';
+      });
+
+      if (tabId === 'checklist') {
+        checklistPanel.classList.remove('hidden');
+        blockPanel.classList.add('hidden');
+        return;
+      }
+
+      checklistPanel.classList.add('hidden');
+      blockPanel.classList.remove('hidden');
+
+      const b = blocks[tabId];
+      titleEl.textContent = b.title;
+      descEl.textContent = b.desc;
+      whereEl.textContent = b.where;
+      noteEl.textContent = b.note;
+
+      const doc = '<!DOCTYPE html><html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:12px;background:#ffffff;}</style></head><body>' + b.code + '</body></html>';
+      iframeEl.srcdoc = doc;
+      const isMobile = frameContainer.style.maxWidth === '375px';
+      iframeEl.style.height = (b.height + (isMobile ? (b.mobileExtra || 200) : 0)) + 'px';
+
+      codeEl.textContent = b.code;
+      codeSizeEl.textContent = b.code.length.toLocaleString('uk-UA') + ' символів';
+    }
+
+    tabs.forEach(btn => btn.addEventListener('click', () => renderTab(btn.dataset.tab)));
+
+    toggleViewBtn.addEventListener('click', () => {
+      showCode = !showCode;
+      previewWrapper.classList.toggle('hidden', showCode);
+      codeWrapper.classList.toggle('hidden', !showCode);
+      toggleViewBtn.textContent = showCode ? 'Показати перегляд' : 'Показати HTML-код';
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      const b = blocks[currentTab];
+      if (!b) return;
+      try {
+        await navigator.clipboard.writeText(b.code);
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = b.code;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const orig = copyBtn.textContent;
+      copyBtn.textContent = 'Скопійовано!';
+      setTimeout(() => { copyBtn.textContent = orig; }, 1800);
+    });
+
+    widthDesktop.addEventListener('click', () => {
+      frameContainer.style.maxWidth = '100%';
+      const b = blocks[currentTab];
+      if (b) iframeEl.style.height = b.height + 'px';
+      widthDesktop.classList.add('text-[var(--foreground)]', 'font-medium');
+      widthMobile.classList.remove('text-[var(--foreground)]', 'font-medium');
+    });
+
+    widthMobile.addEventListener('click', () => {
+      frameContainer.style.maxWidth = '375px';
+      const b = blocks[currentTab];
+      if (b) iframeEl.style.height = (b.height + (b.mobileExtra || 200)) + 'px';
+      widthMobile.classList.add('text-[var(--foreground)]', 'font-medium');
+      widthDesktop.classList.remove('text-[var(--foreground)]', 'font-medium');
+    });
+
+    renderTab('checklist');
+  </script>
+</body>
+</html>
