@@ -196,6 +196,10 @@ a:hover {
 .brand img {
   width: 42px;
   height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(212, 180, 106, 0.55);
+  background: #1e2b36;
   flex-shrink: 0;
 }
 
@@ -591,6 +595,7 @@ a.quick-value:hover {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center 20%;
 }
 
 .photo-caption {
@@ -1058,8 +1063,20 @@ a.quick-value:hover {
 
 .news-media img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.news-card--featured .news-media img {
+  aspect-ratio: 16 / 9;
+}
+
+.news-media img.is-contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 10px;
 }
 
 .news-date {
@@ -1122,6 +1139,29 @@ a.quick-value:hover {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.gallery-card img.is-contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+}
+
+.gallery-banner {
+  margin: 0 0 20px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  background: var(--slate-dark);
+}
+
+.gallery-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .gallery-card figcaption {
