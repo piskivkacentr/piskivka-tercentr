@@ -16,7 +16,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body id="top" class="ny-2027">
+<body id="top">
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
 
   <!-- Top Utility Bar -->
@@ -27,22 +27,10 @@
         <a href="tel:+380961230426">(096) 123-04-26</a>
         <a href="mailto:trcentr_piskivka@ukr.net">trcentr_piskivka@ukr.net</a>
       </div>
-      <div class="topbar-controls">
-        <button type="button" id="ny-snow-toggle" class="ny-toggle" aria-pressed="true" aria-label="Вимкнути або увімкнути новорічну анімацію снігу">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="12" y1="2" x2="12" y2="22"/>
-            <line x1="3.34" y1="7" x2="20.66" y2="17"/>
-            <line x1="20.66" y1="7" x2="3.34" y2="17"/>
-            <polyline points="9,4 12,7 15,4"/>
-            <polyline points="9,20 12,17 15,20"/>
-          </svg>
-          <span id="ny-snow-label">Сніг</span>
-        </button>
-        <button type="button" id="text-size-toggle" class="text-size-toggle" aria-pressed="false" aria-label="Збільшити розмір шрифту">
-          <span>А / А+</span>
-          <span>Більший шрифт</span>
-        </button>
-      </div>
+      <button type="button" id="text-size-toggle" class="text-size-toggle" aria-pressed="false" aria-label="Збільшити розмір шрифту">
+        <span>А / А+</span>
+        <span>Більший шрифт</span>
+      </button>
     </div>
   </div>
 
@@ -50,16 +38,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="КУ «Пісківський терцентр» — на головну">
-        <span class="brand-emblem-wrap">
-          <img src="assets/img/emblem.jpg" alt="Емблема КУ «Пісківський терцентр»" width="42" height="42" />
-          <svg class="brand-sprig" viewBox="0 0 28 24" fill="none" aria-hidden="true">
-            <path d="M2 18C7 12 13 8 23 6" stroke="#2f7053" stroke-width="2" stroke-linecap="round"/>
-            <path d="M8 13L6 8M10 11L12 6M14 9L13 4M17 7.5L19 3M11 13L15 15M15 10.5L20 12.5" stroke="#3c8b67" stroke-width="1.6" stroke-linecap="round"/>
-            <circle cx="10.5" cy="11.5" r="2.3" fill="#c94040"/>
-            <circle cx="13.8" cy="13.2" r="1.9" fill="#e4c26a"/>
-            <circle cx="11.8" cy="9.2" r="1.6" fill="#d9534f"/>
-          </svg>
-        </span>
+        <img src="assets/img/emblem.jpg" alt="Емблема КУ «Пісківський терцентр»" width="42" height="42" />
         <span class="brand-text">
           <span class="brand-name">КУ «Пісківський терцентр»</span>
           <span class="brand-sub">Пісківська селищна рада</span>
@@ -86,164 +65,26 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero" aria-label="Головна інформація">
-      <!-- New Year 2027 Falling Snow Layer -->
-      <div class="ny-snow" id="ny-snow-hero" aria-hidden="true"></div>
-
-      <!-- New Year 2027 Subtle String Lights & Spruce Garland -->
-      <div class="ny-garland" aria-hidden="true">
-        <svg viewBox="0 0 1440 76" preserveAspectRatio="xMidYMin slice" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <radialGradient id="nyBulbWarm" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#fff7d6" stop-opacity="1"/>
-              <stop offset="45%" stop-color="#f2c866" stop-opacity="0.72"/>
-              <stop offset="100%" stop-color="#f2c866" stop-opacity="0"/>
-            </radialGradient>
-            <radialGradient id="nyBulbIce" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#f4fbff" stop-opacity="1"/>
-              <stop offset="45%" stop-color="#9ad0f5" stop-opacity="0.65"/>
-              <stop offset="100%" stop-color="#9ad0f5" stop-opacity="0"/>
-            </radialGradient>
-            <radialGradient id="nyBulbRed" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#ffe6e2" stop-opacity="1"/>
-              <stop offset="50%" stop-color="#e36d66" stop-opacity="0.6"/>
-              <stop offset="100%" stop-color="#e36d66" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <!-- Delicate hanging cord swags -->
-          <path d="M-20,6 Q180,48 360,8 Q540,48 720,8 Q900,48 1080,8 Q1260,48 1460,6" stroke="#182a24" stroke-width="2.4" stroke-linecap="round" opacity="0.88"/>
-          <path d="M-20,6 Q180,48 360,8 Q540,48 720,8 Q900,48 1080,8 Q1260,48 1460,6" stroke="#315e4a" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.65"/>
-          <!-- Layered pine sprig clusters along top edge -->
-          <g stroke="#29634b" stroke-width="2.4" stroke-linecap="round" opacity="0.95">
-            <path d="M350,4 L332,20 M354,5 L343,25 M360,6 L360,27 M366,5 L377,25 M370,4 L388,20"/>
-            <path d="M710,4 L692,21 M714,5 L703,26 M720,6 L720,28 M726,5 L737,26 M730,4 L748,21"/>
-            <path d="M1070,4 L1052,20 M1074,5 L1063,25 M1080,6 L1080,27 M1086,5 L1097,25 M1090,4 L1108,20"/>
-            <path d="M15,2 L4,17 M22,4 L18,23 M30,6 L39,21 M1410,6 L1401,21 M1418,4 L1422,23 M1425,2 L1436,17"/>
-          </g>
-          <g stroke="#4a9472" stroke-width="1.5" stroke-linecap="round" opacity="0.9">
-            <path d="M360,5 L339,15 M360,5 L349,22 M360,5 L371,22 M360,5 L381,15"/>
-            <path d="M720,5 L699,16 M720,5 L709,23 M720,5 L731,23 M720,5 L741,16"/>
-            <path d="M1080,5 L1059,15 M1080,5 L1069,22 M1080,5 L1091,22 M1080,5 L1101,15"/>
-          </g>
-          <!-- Hanging mini glass baubles -->
-          <g class="ny-baubles">
-            <line x1="180" y1="27" x2="180" y2="41" stroke="#c8ab65" stroke-width="1" opacity="0.8"/>
-            <circle cx="180" cy="46" r="5.5" fill="#d9b664"/>
-            <circle cx="178.2" cy="44" r="1.7" fill="#fff4d1" opacity="0.85"/>
-
-            <line x1="540" y1="27" x2="540" y2="42" stroke="#9ec4e0" stroke-width="1" opacity="0.75"/>
-            <circle cx="540" cy="47" r="5.5" fill="#7aa9d0"/>
-            <circle cx="538.2" cy="45" r="1.7" fill="#eef8ff" opacity="0.85"/>
-
-            <line x1="900" y1="27" x2="900" y2="41" stroke="#c8ab65" stroke-width="1" opacity="0.8"/>
-            <circle cx="900" cy="46" r="5.5" fill="#b9433f"/>
-            <circle cx="898.2" cy="44" r="1.7" fill="#ffe1de" opacity="0.85"/>
-
-            <line x1="1260" y1="27" x2="1260" y2="42" stroke="#c8ab65" stroke-width="1" opacity="0.8"/>
-            <circle cx="1260" cy="47" r="5.5" fill="#d9b664"/>
-            <circle cx="1258.2" cy="45" r="1.7" fill="#fff4d1" opacity="0.85"/>
-          </g>
-          <!-- Twinkling warm bulbs -->
-          <g class="ny-bulb ny-bulb--a">
-            <circle cx="90" cy="21" r="12" fill="url(#nyBulbWarm)"/>
-            <circle cx="90" cy="21" r="3" fill="#fff4cc"/>
-          </g>
-          <g class="ny-bulb ny-bulb--b">
-            <circle cx="270" cy="22" r="12" fill="url(#nyBulbIce)"/>
-            <circle cx="270" cy="22" r="3" fill="#f0f9ff"/>
-          </g>
-          <g class="ny-bulb ny-bulb--c">
-            <circle cx="360" cy="14" r="13" fill="url(#nyBulbRed)"/>
-            <circle cx="360" cy="14" r="3.2" fill="#ffe9e6"/>
-          </g>
-          <g class="ny-bulb ny-bulb--a">
-            <circle cx="450" cy="22" r="12" fill="url(#nyBulbWarm)"/>
-            <circle cx="450" cy="22" r="3" fill="#fff4cc"/>
-          </g>
-          <g class="ny-bulb ny-bulb--b">
-            <circle cx="630" cy="22" r="12" fill="url(#nyBulbWarm)"/>
-            <circle cx="630" cy="22" r="3" fill="#fff4cc"/>
-          </g>
-          <g class="ny-bulb ny-bulb--c">
-            <circle cx="720" cy="14" r="14" fill="url(#nyBulbWarm)"/>
-            <circle cx="720" cy="14" r="3.4" fill="#fff8dc"/>
-          </g>
-          <g class="ny-bulb ny-bulb--a">
-            <circle cx="810" cy="22" r="12" fill="url(#nyBulbIce)"/>
-            <circle cx="810" cy="22" r="3" fill="#f0f9ff"/>
-          </g>
-          <g class="ny-bulb ny-bulb--b">
-            <circle cx="990" cy="22" r="12" fill="url(#nyBulbWarm)"/>
-            <circle cx="990" cy="22" r="3" fill="#fff4cc"/>
-          </g>
-          <g class="ny-bulb ny-bulb--c">
-            <circle cx="1080" cy="14" r="13" fill="url(#nyBulbIce)"/>
-            <circle cx="1080" cy="14" r="3.2" fill="#f0f9ff"/>
-          </g>
-          <g class="ny-bulb ny-bulb--a">
-            <circle cx="1170" cy="22" r="12" fill="url(#nyBulbRed)"/>
-            <circle cx="1170" cy="22" r="3" fill="#ffe9e6"/>
-          </g>
-          <g class="ny-bulb ny-bulb--b">
-            <circle cx="1350" cy="21" r="12" fill="url(#nyBulbWarm)"/>
-            <circle cx="1350" cy="21" r="3" fill="#fff4cc"/>
-          </g>
-        </svg>
-      </div>
-
       <div class="container">
-        <div class="hero-layout">
-          <div class="hero-inner">
-            <span class="hero-eyebrow">Пісківська територіальна громада · Бучанський район</span>
-            <h1>Центр надання соціальних послуг населенню</h1>
-            <div class="hero-rule" aria-hidden="true"></div>
-            <p class="hero-lead">
-              Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради» підтримує людей похилого віку, осіб з інвалідністю, сім’ї у складних життєвих обставинах, ветеранів, демобілізованих осіб і членів їхніх сімей.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="tel:+380961230426">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
-                (096) 123-04-26
-              </a>
-              <a class="btn btn-outline-light" href="#services">Каталог 20 послуг</a>
-              <a class="btn btn-tg" href="https://t.me/+380961230426" target="_blank" rel="noopener noreferrer">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-                Telegram
-              </a>
-              <a class="btn btn-viber" href="viber://chat?number=%2B380961230426">Viber</a>
-            </div>
+        <div class="hero-inner">
+          <span class="hero-eyebrow">Пісківська територіальна громада · Бучанський район</span>
+          <h1>Центр надання соціальних послуг населенню</h1>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <p class="hero-lead">
+            Комунальна установа «Центр надання соціальних послуг населенню (територіальний центр) Пісківської селищної ради» підтримує людей похилого віку, осіб з інвалідністю, сім’ї у складних життєвих обставинах, ветеранів, демобілізованих осіб і членів їхніх сімей.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+380961230426">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+              (096) 123-04-26
+            </a>
+            <a class="btn btn-outline-light" href="#services">Каталог 20 послуг</a>
+            <a class="btn btn-tg" href="https://t.me/+380961230426" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+              Telegram
+            </a>
+            <a class="btn btn-viber" href="viber://chat?number=%2B380961230426">Viber</a>
           </div>
-
-          <aside class="ny-card" aria-label="Новорічне привітання 2027">
-            <div class="ny-card-ornament" aria-hidden="true">
-              <svg viewBox="0 0 180 54" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Left spruce sprig -->
-                <path d="M12 40 C38 28, 60 25, 80 27" stroke="#4d8f6e" stroke-width="2" stroke-linecap="round"/>
-                <path d="M24 35 L18 24 M34 31 L30 19 M46 28 L44 16 M58 27 L58 15 M32 33 L36 42 M46 29 L52 39 M60 27 L67 36" stroke="#6bb08d" stroke-width="1.5" stroke-linecap="round"/>
-                <!-- Right spruce sprig -->
-                <path d="M168 40 C142 28, 120 25, 100 27" stroke="#4d8f6e" stroke-width="2" stroke-linecap="round"/>
-                <path d="M156 35 L162 24 M146 31 L150 19 M134 28 L136 16 M122 27 L122 15 M148 33 L144 42 M134 29 L128 39 M120 27 L113 36" stroke="#6bb08d" stroke-width="1.5" stroke-linecap="round"/>
-                <!-- Center golden star -->
-                <path d="M90 5 L94.2 21.8 L111 26 L94.2 30.2 L90 47 L85.8 30.2 L69 26 L85.8 21.8 Z" fill="#ebd28c"/>
-                <path d="M90 12 L92 24 L104 26 L92 28 L90 40 L88 28 L76 26 L88 24 Z" fill="#fff7df" opacity="0.8"/>
-                <!-- Small golden berries -->
-                <circle cx="52" cy="27" r="2.6" fill="#d35852"/>
-                <circle cx="128" cy="27" r="2.6" fill="#d35852"/>
-                <circle cx="42" cy="34" r="2" fill="#e8cd82"/>
-                <circle cx="138" cy="34" r="2" fill="#e8cd82"/>
-                <!-- Tiny sparkles -->
-                <circle cx="28" cy="14" r="1.4" fill="#d6ebfa" opacity="0.9"/>
-                <circle cx="152" cy="14" r="1.4" fill="#d6ebfa" opacity="0.9"/>
-              </svg>
-            </div>
-            <div class="ny-card-kicker">З прийдешнім</div>
-            <div class="ny-card-year">2027</div>
-            <h2 class="ny-card-title">Щасливого Нового року!</h2>
-            <p class="ny-card-text">
-              Миру, міцного здоров’я, родинного тепла, світлих днів та добрих новин кожній оселі Пісківської громади.
-            </p>
-            <div class="ny-card-rule" aria-hidden="true"></div>
-            <div class="ny-card-sign">З турботою, колектив терцентру</div>
-          </aside>
         </div>
       </div>
     </section>
@@ -957,16 +798,7 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="ny-snow ny-snow--footer" id="ny-snow-footer" aria-hidden="true"></div>
     <div class="container">
-      <div class="ny-footer-banner">
-        <svg class="ny-footer-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <path d="M14 2 L16.2 10.2 L24 12 L16.2 13.8 L14 22 L11.8 13.8 L4 12 L11.8 10.2 Z" fill="#e8cf8e"/>
-          <circle cx="22" cy="6" r="1.4" fill="#cde6f7"/>
-          <circle cx="6" cy="20" r="1.2" fill="#cde6f7"/>
-        </svg>
-        <p><strong>З прийдешнім 2027 роком!</strong> Нехай Новий рік принесе мир, здоров’я, тепло та впевненість у завтрашньому дні кожній родині громади.</p>
-      </div>
       <div class="footer-inner">
         <div class="footer-brand">
           <strong>КУ «Пісківський терцентр»</strong>
